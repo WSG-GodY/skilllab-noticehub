@@ -1,0 +1,30 @@
+{
+  "api": {
+    "migratedPerUser": 25,
+    "parallelReads": 12,
+    "snapshotPageSizes": [
+      7,
+      7,
+      7,
+      4
+    ],
+    "unique": 25,
+    "missing": 0,
+    "duplicates": 0,
+    "afterRefresh": 26,
+    "invalidQueries400": 8,
+    "crossUserStatus": 400
+  },
+  "edge": {
+    "visibleRows": [
+      10,
+      20,
+      26
+    ],
+    "lateRowsAfterSwitch": 0,
+    "newNoticeWhileExpanded": true,
+    "refreshedRows": 10,
+    "firstTitle": "Notice 27",
+    "errors": []
+  }
+}

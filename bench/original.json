@@ -1,0 +1,56 @@
+{
+  "measured": "2026-12-31T09:40:55.465018+08:00",
+  "endpoint": "GET /api/inbox/{user}",
+  "network": "127.0.0.1 HTTP/1.1 keep-alive",
+  "host": "Windows-11-10.0.26300-SP0",
+  "java": "20.0.1",
+  "client": "3.12.16",
+  "db": "file-backed H2, WRITE_DELAY=0",
+  "concurrency": 16,
+  "warmup": 2400,
+  "subscribers": 24,
+  "topic_count": 3,
+  "notices": 150,
+  "deliveries": 1200,
+  "items_per_response": 50,
+  "rounds": [
+    {
+      "requests": 57411,
+      "seconds": 20.004785,
+      "req_s": 2869.86,
+      "p50_ms": 4.815,
+      "p95_ms": 11.441,
+      "p99_ms": 15.562,
+      "bad": 0
+    },
+    {
+      "requests": 58034,
+      "seconds": 20.003802,
+      "req_s": 2901.15,
+      "p50_ms": 4.816,
+      "p95_ms": 11.064,
+      "p99_ms": 14.949,
+      "bad": 0
+    },
+    {
+      "requests": 64274,
+      "seconds": 20.002422,
+      "req_s": 3213.31,
+      "p50_ms": 4.26,
+      "p95_ms": 10.355,
+      "p99_ms": 14.391,
+      "bad": 0
+    }
+  ],
+  "measured_seconds_per_round": 20,
+  "aggregate": {
+    "requests": 179719,
+    "seconds": 60.011009,
+    "req_s": 2994.77,
+    "p50_ms": 4.619,
+    "p95_ms": 10.95,
+    "p99_ms": 15.003,
+    "bad": 0
+  },
+  "method": "Sequential requests per connection, 3 rounds. Percentiles nearest rank on all measured client intervals to full response body. Each body validated. req/s includes validation time, excludes warmup and seeding."
+}

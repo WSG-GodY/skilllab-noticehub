@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NoticeHub · 科研通知中心</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="main.css">
+<body><div id="app" v-cloak>
+<header><nav><span class="logo"><svg width="25" height="25" viewBox="0 0 30 30" fill="none" stroke="white" stroke-width="2.4"><path d="M4 7h22v17H4zM4 7l11 9L26 7"/></svg></span><b>NoticeHub</b><span class="sub">科研通知中心</span>
+<div class="tabs"><button id="home" :aria-pressed="!ops" @click="view(false)">项目动态</button><button id="operations" :aria-pressed="ops" @click="view(true)">投递管理 <em v-if="state.dead">{{state.dead}}</em></button></div>
+<label>演示用户 <select id="user" v-model="user" @change="switchUser"><option v-for="(n,k) in users" :value="k">{{n}}</option></select></label></nav></header>
+<main>
+<template v-if="!ops">
+<div class="title"><div><p class="eyebrow">科研项目　 /　 订阅与提醒</p><h1>项目动态</h1></div><button id="publisher" class="fill" @click="edit()">＋ 发布公告</button></div>
+<section class="projects">
+<article v-for="p in projects" :key="p.program" :id="p.program">
+<div class="top"><span :class="'icon '+p.program">{{titles[p.program][0]}}</span><span class="version">{{p.version?'版本 '+p.version:'等待首发'}}</span></div>
+<h2>{{titles[p.program]}}</h2>
+<p class="desc">{{p.title||description[p.program]}}</p>
+<div class="date"><span>申报截止</span><strong>{{p.deadline||'待公布'}}</strong></div>
+<div class="top"><button class="follow" :class="{active:p.subscribed}" @click="toggle(p)" :disabled="busy">{{p.subscribed?'✓ 已订阅':'＋ 订阅'}}</button>
+<button class="plain" @click="edit(p.program)">更新公告 <span>↗</span></button></div>
+</article></section>
+<div class="title mini"><h2>我的收件箱　<small aria-live="polite">已显示 {{inbox.length}}</small></h2><button class="plain" id="refresh-inbox" @click="load(true)">{{hasNew?'有新通知 · 刷新':'↻　刷新'}}</button></div>
+<section class="mail">
+<p class="empty" v-if="!inbox.length">暂无通知。先订阅一个项目，再发布公告，就能看到截止日期的变化。</p>
+<div class="row" v-for="r in inbox" :key="r.program+r.version"><span class="tag" :class="{changed:r.previousDeadline&&r.previousDeadline!=r.deadline}">{{r.program==='delivery_drill'?'补发演练':!r.previousDeadline?'首次发布':r.previousDeadline!=r.deadline?'日期变更':'标题更新'}}</span><div><small>{{titles[r.program]||'站内信测试'}}　·　版本 {{r.version}}</small><h3>{{r.title}}</h3></div><div class="times" v-if="r.program==='delivery_drill'">累计尝试 {{r.attempts}} 次，收件成功</div><div v-else class="times"><span v-if="r.previousDeadline && r.previousDeadline!=r.deadline"><del>{{r.previousDeadline}}</del>　→　</span><strong>{{r.deadline}}</strong></div></div>
+<button class="plain more" id="load-more" v-if="nextCursor" @click="more" :disabled="paging">{{paging?'加载中…':'加载更多 ↓'}}</button>
+</section>
+ </template>
+ <template v-else>
+ <div class="title"><div><p class="eyebrow">运营台　 /　 站内信</p><h1>投递管理</h1></div>
+ <button id="drill" class="fill" @click="drill" :disabled="busy||hasDrill">模拟投递失败</button></div>
+ <aside><b>本地故障演练</b>　为{{users[user]}}创建一条独立测试消息，模拟写入收件箱后连续回滚 5 次。约 5 秒后可手动补发，不影响真实订阅关系。</aside>
+ <div class="title mini"><h2>异常与恢复记录 <small>待处理 {{state.dead||0}}</small></h2><button class="plain" @click="load(true)">↻　刷新</button></div>
+ <section class="mail">
+ <div v-if="!delivery.length" class="empty">当前没有异常记录。点击「模拟投递失败」即可开始演练。</div>
+ <div v-for="d in delivery" :key="[d.program,d.version,d.user].join('.')" class="delivery">
+ <div><span class="badge" :class="d.state">{{d.state==='DEAD'?'需人工处理':d.state==='DONE'?'补发已送达':d.round?'补发中':d.tries?'自动重试中':'首次投递中'}}</span>
+ <h3>{{d.title}}</h3><small>{{users[d.user]||d.user}}　·　版本 {{d.version}}</small></div>
+ <div><small>上次失败原因</small><p class="reason">{{d.reason==='SIMULATED_ROLLBACK'?'模拟入箱事务回滚':d.reason==='DELIVERY_ERROR'?'站内信写入失败':'等待执行'}}</p><small>{{formatTime(d.touched)}}</small></div>
+ <div><small>累计尝试 {{d.attempts}} 次　·　补发 {{d.round}} 次</small>
+ <div class="progress"><i v-for="i in 5" :class="{hit:i<=d.tries,done:d.state==='DONE'}"></i></div>
+ <small v-if="d.state!=='DONE'">本轮尝试 {{d.tries}} / 5 次</small><small v-else>本轮第 {{d.tries}} 次送达</small></div>
+ <button class="retry fill" v-if="d.state==='DEAD'" @click="redrive(d)" :disabled="busy">人工补发</button>
+ <button class="go plain" v-else-if="d.state==='DONE' && users[d.user]" @click="openInbox(d.user)">查看收件箱 →</button>
+ <small v-else>{{d.state==='DONE'?'已恢复':'自动处理中'}}</small>
+ </div>
+ </section>
+ <p class="tips">按待处理、重试中、已恢复的顺序显示前 50 条记录。每轮含 1 次首次投递和至多 4 次重试。</p>
+ </template>
+<footer>仅供本机演示，用户可切换。取消订阅后，已发布的通知仍会送达。<span>待投递 {{state.pending||0}}　失败 {{state.dead||0}}</span></footer>
+</main>
+<dialog ref="dialog" @close="problem=''"><form @submit.prevent="publish">
+<div class="top"><h2>发布项目公告</h2><button class="plain" type="button" @click="$refs.dialog.close()">关闭</button></div>
+<label>科研项目<select id="program" v-model="form.program" @change="reset(form.program)"><option v-for="(t,k) in titles" :value="k">{{t}}</option></select></label>
+<label>公告标题<input id="noticeTitle" v-model.trim="form.title" maxlength="200" required></label>
+<label>申报截止日期<input id="deadline" type="date" v-model="form.deadline" required></label>
+<label>公告版本<input id="revision" type="number" step="1" min="1" max="2147483647" v-model.number="form.version" required></label>
+<p class="tips">相同版本和内容会自动去重。新版本若只修改版本号，不会向订阅者发送通知。</p>
+<p role="alert" v-if="problem">{{problem}}</p>
+<button class="fill" id="send" :disabled="busy">确认发布</button></form></dialog>
+<div v-if="msg" class="toast" role="status">{{msg}}</div>
+</div><script src="vue.global.prod.js"></script><script src="main.js"></script></body></html>
