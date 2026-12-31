@@ -1,0 +1,954 @@
+{
+  "rows": [
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "explicit",
+      "gold": "search_log",
+      "group": "explicit-0",
+      "request": "Search the service logs for the exact string cache_gate."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "explicit",
+      "gold": "search_log",
+      "group": "explicit-0",
+      "request": "Search the service logs for the exact string cache_gate_184."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "explicit",
+      "gold": "read_lines",
+      "group": "explicit-0",
+      "request": "For the cache_gate incident, read log line 4129 in context."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "explicit",
+      "gold": "read_lines",
+      "group": "explicit-0",
+      "request": "For the cache_gate_184 incident, read log line 4129 in context."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "explicit",
+      "gold": "lookup_symbol",
+      "group": "explicit-0",
+      "request": "Locate the Python definition of the function cache_gate."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "explicit",
+      "gold": "lookup_symbol",
+      "group": "explicit-0",
+      "request": "Locate the Python definition of the function cache_gate_184."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "question",
+      "gold": "search_log",
+      "group": "question-0",
+      "request": "How often was cache_gate printed to the terminal?"
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "question",
+      "gold": "search_log",
+      "group": "question-0",
+      "request": "How often was cache_gate_184 printed to the terminal?"
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "question",
+      "gold": "read_lines",
+      "group": "question-0",
+      "request": "What did the job print near row 4129 during cache_gate?"
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "question",
+      "gold": "read_lines",
+      "group": "question-0",
+      "request": "What did the job print near row 4129 during cache_gate_184?"
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "question",
+      "gold": "lookup_symbol",
+      "group": "question-0",
+      "request": "Which source module contains the body of cache_gate?"
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "question",
+      "gold": "lookup_symbol",
+      "group": "question-0",
+      "request": "Which source module contains the body of cache_gate_184?"
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "terse",
+      "gold": "search_log",
+      "group": "terse-0",
+      "request": "All console hits for cache_gate, please."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "terse",
+      "gold": "search_log",
+      "group": "terse-0",
+      "request": "All console hits for cache_gate_184, please."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "terse",
+      "gold": "read_lines",
+      "group": "terse-0",
+      "request": "cache_gate run, five lines centered on 4129."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "terse",
+      "gold": "read_lines",
+      "group": "terse-0",
+      "request": "cache_gate_184 run, five lines centered on 4129."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "terse",
+      "gold": "lookup_symbol",
+      "group": "terse-0",
+      "request": "cache_gate declaration in the repo, please."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "terse",
+      "gold": "lookup_symbol",
+      "group": "terse-0",
+      "request": "cache_gate_184 declaration in the repo, please."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "distractor",
+      "gold": "search_log",
+      "group": "distractor-0",
+      "request": "Line 4129 names cache_gate. Find every other occurrence in the logs."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "distractor",
+      "gold": "search_log",
+      "group": "distractor-0",
+      "request": "Line 4129 names cache_gate_184. Find every other occurrence in the logs."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "distractor",
+      "gold": "read_lines",
+      "group": "distractor-0",
+      "request": "Line 4129 names cache_gate. Give me the raw lines immediately below it."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "distractor",
+      "gold": "read_lines",
+      "group": "distractor-0",
+      "request": "Line 4129 names cache_gate_184. Give me the raw lines immediately below it."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "distractor",
+      "gold": "lookup_symbol",
+      "group": "distractor-0",
+      "request": "Line 4129 names cache_gate. Open the function that implements it."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "distractor",
+      "gold": "lookup_symbol",
+      "group": "distractor-0",
+      "request": "Line 4129 names cache_gate_184. Open the function that implements it."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "negation",
+      "gold": "search_log",
+      "group": "negation-0",
+      "request": "Do not open the function cache_gate or jump to line 4129. Look for that name across all logs."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "negation",
+      "gold": "search_log",
+      "group": "negation-0",
+      "request": "Do not open the function cache_gate_184 or jump to line 4129. Look for that name across all logs."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "negation",
+      "gold": "read_lines",
+      "group": "negation-0",
+      "request": "Do not search for cache_gate. I only need the text surrounding log line 4129."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "negation",
+      "gold": "read_lines",
+      "group": "negation-0",
+      "request": "Do not search for cache_gate_184. I only need the text surrounding log line 4129."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "negation",
+      "gold": "lookup_symbol",
+      "group": "negation-0",
+      "request": "Do not read line 4129 of the log. Take me to the implementation of cache_gate."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "negation",
+      "gold": "lookup_symbol",
+      "group": "negation-0",
+      "request": "Do not read line 4129 of the log. Take me to the implementation of cache_gate_184."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "implicit",
+      "gold": "search_log",
+      "group": "implicit-0",
+      "request": "The build first mentions cache_gate at record 4129. I need all mentions across the entire output."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "implicit",
+      "gold": "search_log",
+      "group": "implicit-0",
+      "request": "The build first mentions cache_gate_184 at record 4129. I need all mentions across the entire output."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "implicit",
+      "gold": "read_lines",
+      "group": "implicit-0",
+      "request": "The build mentions cache_gate. I only need the three entries adjacent to record 4129."
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "implicit",
+      "gold": "read_lines",
+      "group": "implicit-0",
+      "request": "The build mentions cache_gate_184. I only need the three entries adjacent to record 4129."
+    },
+    {
+      "arm": "control",
+      "entity": "cache_gate",
+      "family": "implicit",
+      "gold": "lookup_symbol",
+      "group": "implicit-0",
+      "request": "The build mentions cache_gate at record 4129. Where in the codebase is this routine written?"
+    },
+    {
+      "arm": "numbered",
+      "entity": "cache_gate_184",
+      "family": "implicit",
+      "gold": "lookup_symbol",
+      "group": "implicit-0",
+      "request": "The build mentions cache_gate_184 at record 4129. Where in the codebase is this routine written?"
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "explicit",
+      "gold": "search_log",
+      "group": "explicit-1",
+      "request": "Search the service logs for the exact string FLUSH_PACKET."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "explicit",
+      "gold": "search_log",
+      "group": "explicit-1",
+      "request": "Search the service logs for the exact string FLUSH_PACKET_36."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "explicit",
+      "gold": "read_lines",
+      "group": "explicit-1",
+      "request": "For the FLUSH_PACKET incident, read log line 2917 in context."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "explicit",
+      "gold": "read_lines",
+      "group": "explicit-1",
+      "request": "For the FLUSH_PACKET_36 incident, read log line 2917 in context."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "explicit",
+      "gold": "lookup_symbol",
+      "group": "explicit-1",
+      "request": "Locate the Python definition of the function FLUSH_PACKET."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "explicit",
+      "gold": "lookup_symbol",
+      "group": "explicit-1",
+      "request": "Locate the Python definition of the function FLUSH_PACKET_36."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "question",
+      "gold": "search_log",
+      "group": "question-1",
+      "request": "How often was FLUSH_PACKET printed to the terminal?"
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "question",
+      "gold": "search_log",
+      "group": "question-1",
+      "request": "How often was FLUSH_PACKET_36 printed to the terminal?"
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "question",
+      "gold": "read_lines",
+      "group": "question-1",
+      "request": "What did the job print near row 2917 during FLUSH_PACKET?"
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "question",
+      "gold": "read_lines",
+      "group": "question-1",
+      "request": "What did the job print near row 2917 during FLUSH_PACKET_36?"
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "question",
+      "gold": "lookup_symbol",
+      "group": "question-1",
+      "request": "Which source module contains the body of FLUSH_PACKET?"
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "question",
+      "gold": "lookup_symbol",
+      "group": "question-1",
+      "request": "Which source module contains the body of FLUSH_PACKET_36?"
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "terse",
+      "gold": "search_log",
+      "group": "terse-1",
+      "request": "All console hits for FLUSH_PACKET, please."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "terse",
+      "gold": "search_log",
+      "group": "terse-1",
+      "request": "All console hits for FLUSH_PACKET_36, please."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "terse",
+      "gold": "read_lines",
+      "group": "terse-1",
+      "request": "FLUSH_PACKET run, five lines centered on 2917."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "terse",
+      "gold": "read_lines",
+      "group": "terse-1",
+      "request": "FLUSH_PACKET_36 run, five lines centered on 2917."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "terse",
+      "gold": "lookup_symbol",
+      "group": "terse-1",
+      "request": "FLUSH_PACKET declaration in the repo, please."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "terse",
+      "gold": "lookup_symbol",
+      "group": "terse-1",
+      "request": "FLUSH_PACKET_36 declaration in the repo, please."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "distractor",
+      "gold": "search_log",
+      "group": "distractor-1",
+      "request": "Line 2917 names FLUSH_PACKET. Find every other occurrence in the logs."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "distractor",
+      "gold": "search_log",
+      "group": "distractor-1",
+      "request": "Line 2917 names FLUSH_PACKET_36. Find every other occurrence in the logs."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "distractor",
+      "gold": "read_lines",
+      "group": "distractor-1",
+      "request": "Line 2917 names FLUSH_PACKET. Give me the raw lines immediately below it."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "distractor",
+      "gold": "read_lines",
+      "group": "distractor-1",
+      "request": "Line 2917 names FLUSH_PACKET_36. Give me the raw lines immediately below it."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "distractor",
+      "gold": "lookup_symbol",
+      "group": "distractor-1",
+      "request": "Line 2917 names FLUSH_PACKET. Open the function that implements it."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "distractor",
+      "gold": "lookup_symbol",
+      "group": "distractor-1",
+      "request": "Line 2917 names FLUSH_PACKET_36. Open the function that implements it."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "negation",
+      "gold": "search_log",
+      "group": "negation-1",
+      "request": "Do not open the function FLUSH_PACKET or jump to line 2917. Look for that name across all logs."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "negation",
+      "gold": "search_log",
+      "group": "negation-1",
+      "request": "Do not open the function FLUSH_PACKET_36 or jump to line 2917. Look for that name across all logs."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "negation",
+      "gold": "read_lines",
+      "group": "negation-1",
+      "request": "Do not search for FLUSH_PACKET. I only need the text surrounding log line 2917."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "negation",
+      "gold": "read_lines",
+      "group": "negation-1",
+      "request": "Do not search for FLUSH_PACKET_36. I only need the text surrounding log line 2917."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "negation",
+      "gold": "lookup_symbol",
+      "group": "negation-1",
+      "request": "Do not read line 2917 of the log. Take me to the implementation of FLUSH_PACKET."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "negation",
+      "gold": "lookup_symbol",
+      "group": "negation-1",
+      "request": "Do not read line 2917 of the log. Take me to the implementation of FLUSH_PACKET_36."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "implicit",
+      "gold": "search_log",
+      "group": "implicit-1",
+      "request": "The build first mentions FLUSH_PACKET at record 2917. I need all mentions across the entire output."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "implicit",
+      "gold": "search_log",
+      "group": "implicit-1",
+      "request": "The build first mentions FLUSH_PACKET_36 at record 2917. I need all mentions across the entire output."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "implicit",
+      "gold": "read_lines",
+      "group": "implicit-1",
+      "request": "The build mentions FLUSH_PACKET. I only need the three entries adjacent to record 2917."
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "implicit",
+      "gold": "read_lines",
+      "group": "implicit-1",
+      "request": "The build mentions FLUSH_PACKET_36. I only need the three entries adjacent to record 2917."
+    },
+    {
+      "arm": "control",
+      "entity": "FLUSH_PACKET",
+      "family": "implicit",
+      "gold": "lookup_symbol",
+      "group": "implicit-1",
+      "request": "The build mentions FLUSH_PACKET at record 2917. Where in the codebase is this routine written?"
+    },
+    {
+      "arm": "numbered",
+      "entity": "FLUSH_PACKET_36",
+      "family": "implicit",
+      "gold": "lookup_symbol",
+      "group": "implicit-1",
+      "request": "The build mentions FLUSH_PACKET_36 at record 2917. Where in the codebase is this routine written?"
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "explicit",
+      "gold": "search_log",
+      "group": "explicit-2",
+      "request": "Search the service logs for the exact string emit_state."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "explicit",
+      "gold": "search_log",
+      "group": "explicit-2",
+      "request": "Search the service logs for the exact string emit_state_529."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "explicit",
+      "gold": "read_lines",
+      "group": "explicit-2",
+      "request": "For the emit_state incident, read log line 6091 in context."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "explicit",
+      "gold": "read_lines",
+      "group": "explicit-2",
+      "request": "For the emit_state_529 incident, read log line 6091 in context."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "explicit",
+      "gold": "lookup_symbol",
+      "group": "explicit-2",
+      "request": "Locate the Python definition of the function emit_state."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "explicit",
+      "gold": "lookup_symbol",
+      "group": "explicit-2",
+      "request": "Locate the Python definition of the function emit_state_529."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "question",
+      "gold": "search_log",
+      "group": "question-2",
+      "request": "How often was emit_state printed to the terminal?"
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "question",
+      "gold": "search_log",
+      "group": "question-2",
+      "request": "How often was emit_state_529 printed to the terminal?"
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "question",
+      "gold": "read_lines",
+      "group": "question-2",
+      "request": "What did the job print near row 6091 during emit_state?"
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "question",
+      "gold": "read_lines",
+      "group": "question-2",
+      "request": "What did the job print near row 6091 during emit_state_529?"
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "question",
+      "gold": "lookup_symbol",
+      "group": "question-2",
+      "request": "Which source module contains the body of emit_state?"
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "question",
+      "gold": "lookup_symbol",
+      "group": "question-2",
+      "request": "Which source module contains the body of emit_state_529?"
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "terse",
+      "gold": "search_log",
+      "group": "terse-2",
+      "request": "All console hits for emit_state, please."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "terse",
+      "gold": "search_log",
+      "group": "terse-2",
+      "request": "All console hits for emit_state_529, please."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "terse",
+      "gold": "read_lines",
+      "group": "terse-2",
+      "request": "emit_state run, five lines centered on 6091."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "terse",
+      "gold": "read_lines",
+      "group": "terse-2",
+      "request": "emit_state_529 run, five lines centered on 6091."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "terse",
+      "gold": "lookup_symbol",
+      "group": "terse-2",
+      "request": "emit_state declaration in the repo, please."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "terse",
+      "gold": "lookup_symbol",
+      "group": "terse-2",
+      "request": "emit_state_529 declaration in the repo, please."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "distractor",
+      "gold": "search_log",
+      "group": "distractor-2",
+      "request": "Line 6091 names emit_state. Find every other occurrence in the logs."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "distractor",
+      "gold": "search_log",
+      "group": "distractor-2",
+      "request": "Line 6091 names emit_state_529. Find every other occurrence in the logs."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "distractor",
+      "gold": "read_lines",
+      "group": "distractor-2",
+      "request": "Line 6091 names emit_state. Give me the raw lines immediately below it."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "distractor",
+      "gold": "read_lines",
+      "group": "distractor-2",
+      "request": "Line 6091 names emit_state_529. Give me the raw lines immediately below it."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "distractor",
+      "gold": "lookup_symbol",
+      "group": "distractor-2",
+      "request": "Line 6091 names emit_state. Open the function that implements it."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "distractor",
+      "gold": "lookup_symbol",
+      "group": "distractor-2",
+      "request": "Line 6091 names emit_state_529. Open the function that implements it."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "negation",
+      "gold": "search_log",
+      "group": "negation-2",
+      "request": "Do not open the function emit_state or jump to line 6091. Look for that name across all logs."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "negation",
+      "gold": "search_log",
+      "group": "negation-2",
+      "request": "Do not open the function emit_state_529 or jump to line 6091. Look for that name across all logs."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "negation",
+      "gold": "read_lines",
+      "group": "negation-2",
+      "request": "Do not search for emit_state. I only need the text surrounding log line 6091."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "negation",
+      "gold": "read_lines",
+      "group": "negation-2",
+      "request": "Do not search for emit_state_529. I only need the text surrounding log line 6091."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "negation",
+      "gold": "lookup_symbol",
+      "group": "negation-2",
+      "request": "Do not read line 6091 of the log. Take me to the implementation of emit_state."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "negation",
+      "gold": "lookup_symbol",
+      "group": "negation-2",
+      "request": "Do not read line 6091 of the log. Take me to the implementation of emit_state_529."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "implicit",
+      "gold": "search_log",
+      "group": "implicit-2",
+      "request": "The build first mentions emit_state at record 6091. I need all mentions across the entire output."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "implicit",
+      "gold": "search_log",
+      "group": "implicit-2",
+      "request": "The build first mentions emit_state_529 at record 6091. I need all mentions across the entire output."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "implicit",
+      "gold": "read_lines",
+      "group": "implicit-2",
+      "request": "The build mentions emit_state. I only need the three entries adjacent to record 6091."
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "implicit",
+      "gold": "read_lines",
+      "group": "implicit-2",
+      "request": "The build mentions emit_state_529. I only need the three entries adjacent to record 6091."
+    },
+    {
+      "arm": "control",
+      "entity": "emit_state",
+      "family": "implicit",
+      "gold": "lookup_symbol",
+      "group": "implicit-2",
+      "request": "The build mentions emit_state at record 6091. Where in the codebase is this routine written?"
+    },
+    {
+      "arm": "numbered",
+      "entity": "emit_state_529",
+      "family": "implicit",
+      "gold": "lookup_symbol",
+      "group": "implicit-2",
+      "request": "The build mentions emit_state_529 at record 6091. Where in the codebase is this routine written?"
+    }
+  ],
+  "rubric": "Existing prompt. A/B/C restricted choice. Rule counts distinct train-only single-label cues. No unique winner => confirm. Hybrid uses LoRA exactly on confirmation cases. No tuning.",
+  "rules": {
+    "lookup_symbol": [
+      "add_order",
+      "body",
+      "code",
+      "copy_record",
+      "declaration",
+      "defines",
+      "definition",
+      "file",
+      "flush_cache",
+      "function",
+      "implemented",
+      "implements",
+      "is",
+      "load_batch",
+      "method",
+      "navigate",
+      "python",
+      "reset_pool",
+      "scan_files",
+      "source",
+      "symbol",
+      "up"
+    ],
+    "read_lines": [
+      "around",
+      "at",
+      "context",
+      "display",
+      "excerpt",
+      "five",
+      "give",
+      "happened",
+      "line",
+      "lines",
+      "me",
+      "near",
+      "on",
+      "print",
+      "quote",
+      "raw",
+      "read",
+      "rows",
+      "section",
+      "starting",
+      "text",
+      "through"
+    ],
+    "search_log": [
+      "all",
+      "appear",
+      "build",
+      "cache",
+      "check",
+      "closed",
+      "console",
+      "contain",
+      "did",
+      "duplicate",
+      "entries",
+      "error",
+      "event",
+      "filter",
+      "full",
+      "job",
+      "key",
+      "latest",
+      "logs",
+      "matching",
+      "message",
+      "occurrences",
+      "output",
+      "queue",
+      "rejected",
+      "scan",
+      "search",
+      "socket",
+      "stopped",
+      "stream",
+      "timeout",
+      "write"
+    ]
+  },
+  "train_sha256": "5ce35422ea023a370cde304c43ac294a62decb4dacd7bfd8cba36f90de76ba0b"
+}

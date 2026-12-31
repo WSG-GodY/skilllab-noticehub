@@ -1,0 +1,16 @@
+{
+  "log_lines": 20000,
+  "event": 10001,
+  "frame": 10007,
+  "terminal": "check_test_02",
+  "tools": 5,
+  "successful_resumes": 4,
+  "checked": [
+    "checkpoint_reopen",
+    "no_repeated_tool",
+    "version_mismatch",
+    "budget",
+    "loop",
+    "test_recount"
+  ]
+}

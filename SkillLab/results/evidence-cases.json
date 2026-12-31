@@ -1,0 +1,1016 @@
+[
+  {
+    "case": "manifest",
+    "title": "配置文件解析失败",
+    "lines": 20000,
+    "expected": {
+      "file": "decoder.py",
+      "line": 356,
+      "function": "raw_decode",
+      "exception": "JSONDecodeError"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "decoder.py",
+        "function": "raw_decode",
+        "line": 356,
+        "log_line": 10025,
+        "exception": "JSONDecodeError"
+      },
+      "tokens": 357636,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1678,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "decoder.py",
+        "function": "raw_decode",
+        "line": 356,
+        "log_line": 10025,
+        "exception": "JSONDecodeError"
+      },
+      "tokens": 364,
+      "calls": 3,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 99,
+      "calls": 2,
+      "status": "insufficient"
+    }
+  },
+  {
+    "case": "bundle",
+    "title": "压缩包目录缺失",
+    "lines": 2400,
+    "expected": {
+      "file": "__init__.py",
+      "line": 1463,
+      "function": "_RealGetContents",
+      "exception": "BadZipFile"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "__init__.py",
+        "function": "_RealGetContents",
+        "line": 1463,
+        "log_line": 730,
+        "exception": "BadZipFile"
+      },
+      "tokens": 42923,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1680,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "__init__.py",
+        "function": "_RealGetContents",
+        "line": 1463,
+        "log_line": 730,
+        "exception": "BadZipFile"
+      },
+      "tokens": 262,
+      "calls": 2,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": true,
+      "prediction": {
+        "file": "__init__.py",
+        "function": "_RealGetContents",
+        "line": 1463,
+        "log_line": 730,
+        "exception": "BadZipFile"
+      },
+      "tokens": 262,
+      "calls": 2,
+      "status": "done"
+    }
+  },
+  {
+    "case": "query",
+    "title": "URL 端口不合法",
+    "lines": 1584,
+    "expected": {
+      "file": "parse.py",
+      "line": 182,
+      "function": "port",
+      "exception": "ValueError"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "parse.py",
+        "function": "port",
+        "line": 182,
+        "log_line": 399,
+        "exception": "ValueError"
+      },
+      "tokens": 28323,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1671,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "parse.py",
+        "function": "port",
+        "line": 182,
+        "log_line": 399,
+        "exception": "ValueError"
+      },
+      "tokens": 207,
+      "calls": 2,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": true,
+      "prediction": {
+        "file": "parse.py",
+        "function": "port",
+        "line": 182,
+        "log_line": 399,
+        "exception": "ValueError"
+      },
+      "tokens": 207,
+      "calls": 2,
+      "status": "done"
+    }
+  },
+  {
+    "case": "config",
+    "title": "配置项缺少分组",
+    "lines": 520,
+    "expected": {
+      "file": "configparser.py",
+      "line": 1072,
+      "function": "_read",
+      "exception": "MissingSectionHeaderError"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "configparser.py",
+        "function": "_read",
+        "line": 1072,
+        "log_line": 322,
+        "exception": "MissingSectionHeaderError"
+      },
+      "tokens": 9317,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1670,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "configparser.py",
+        "function": "_read",
+        "line": 1072,
+        "log_line": 322,
+        "exception": "MissingSectionHeaderError"
+      },
+      "tokens": 319,
+      "calls": 2,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": true,
+      "prediction": {
+        "file": "configparser.py",
+        "function": "_read",
+        "line": 1072,
+        "log_line": 322,
+        "exception": "MissingSectionHeaderError"
+      },
+      "tokens": 319,
+      "calls": 2,
+      "status": "done"
+    }
+  },
+  {
+    "case": "artifact",
+    "title": "产物标识格式错误",
+    "lines": 1500,
+    "expected": {
+      "file": "uuid.py",
+      "line": 178,
+      "function": "__init__",
+      "exception": "ValueError"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "uuid.py",
+        "function": "__init__",
+        "line": 178,
+        "log_line": 609,
+        "exception": "ValueError"
+      },
+      "tokens": 26819,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1674,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "uuid.py",
+        "function": "__init__",
+        "line": 178,
+        "log_line": 609,
+        "exception": "ValueError"
+      },
+      "tokens": 201,
+      "calls": 2,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": true,
+      "prediction": {
+        "file": "uuid.py",
+        "function": "__init__",
+        "line": 178,
+        "log_line": 609,
+        "exception": "ValueError"
+      },
+      "tokens": 201,
+      "calls": 2,
+      "status": "done"
+    }
+  },
+  {
+    "case": "limit",
+    "title": "统计样本为空",
+    "lines": 128,
+    "expected": {
+      "file": "statistics.py",
+      "line": 486,
+      "function": "mean",
+      "exception": "StatisticsError"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "statistics.py",
+        "function": "mean",
+        "line": 486,
+        "log_line": 15,
+        "exception": "StatisticsError"
+      },
+      "tokens": 2284,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": true,
+      "prediction": {
+        "file": "statistics.py",
+        "function": "mean",
+        "line": 486,
+        "log_line": 15,
+        "exception": "StatisticsError"
+      },
+      "tokens": 1640,
+      "calls": 1,
+      "status": "done"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "statistics.py",
+        "function": "mean",
+        "line": 486,
+        "log_line": 15,
+        "exception": "StatisticsError"
+      },
+      "tokens": 189,
+      "calls": 2,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": true,
+      "prediction": {
+        "file": "statistics.py",
+        "function": "mean",
+        "line": 486,
+        "log_line": 15,
+        "exception": "StatisticsError"
+      },
+      "tokens": 189,
+      "calls": 2,
+      "status": "done"
+    }
+  },
+  {
+    "case": "args",
+    "title": "启动参数引号未闭合",
+    "lines": 88,
+    "expected": {
+      "file": "shlex.py",
+      "line": 191,
+      "function": "read_token",
+      "exception": "ValueError"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "shlex.py",
+        "function": "read_token",
+        "line": 191,
+        "log_line": 48,
+        "exception": "ValueError"
+      },
+      "tokens": 1587,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": true,
+      "prediction": {
+        "file": "shlex.py",
+        "function": "read_token",
+        "line": 191,
+        "log_line": 48,
+        "exception": "ValueError"
+      },
+      "tokens": 1587,
+      "calls": 1,
+      "status": "done"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "shlex.py",
+        "function": "read_token",
+        "line": 191,
+        "log_line": 48,
+        "exception": "ValueError"
+      },
+      "tokens": 1587,
+      "calls": 1,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": true,
+      "prediction": {
+        "file": "shlex.py",
+        "function": "read_token",
+        "line": 191,
+        "log_line": 48,
+        "exception": "ValueError"
+      },
+      "tokens": 1587,
+      "calls": 1,
+      "status": "done"
+    }
+  },
+  {
+    "case": "format",
+    "title": "时间格式不匹配",
+    "lines": 2560,
+    "expected": {
+      "file": "_strptime.py",
+      "line": 432,
+      "function": "_strptime",
+      "exception": "ValueError"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "_strptime.py",
+        "function": "_strptime",
+        "line": 432,
+        "log_line": 2172,
+        "exception": "ValueError"
+      },
+      "tokens": 45808,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1678,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "_strptime.py",
+        "function": "_strptime",
+        "line": 432,
+        "log_line": 2172,
+        "exception": "ValueError"
+      },
+      "tokens": 292,
+      "calls": 3,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 92,
+      "calls": 2,
+      "status": "insufficient"
+    }
+  },
+  {
+    "case": "level",
+    "title": "日志级别不存在",
+    "lines": 935,
+    "expected": {
+      "file": "__init__.py",
+      "line": 213,
+      "function": "_checkLevel",
+      "exception": "ValueError"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "__init__.py",
+        "function": "_checkLevel",
+        "line": 213,
+        "log_line": 496,
+        "exception": "ValueError"
+      },
+      "tokens": 16719,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1668,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "__init__.py",
+        "function": "_checkLevel",
+        "line": 213,
+        "log_line": 496,
+        "exception": "ValueError"
+      },
+      "tokens": 259,
+      "calls": 3,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 94,
+      "calls": 2,
+      "status": "insufficient"
+    }
+  },
+  {
+    "case": "policy",
+    "title": "正则配置缺少右括号",
+    "lines": 830,
+    "expected": {
+      "file": "_parser.py",
+      "line": 864,
+      "function": "_parse",
+      "exception": "error"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "_parser.py",
+        "function": "_parse",
+        "line": 864,
+        "log_line": 146,
+        "exception": "error"
+      },
+      "tokens": 14911,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1680,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "_parser.py",
+        "function": "_parse",
+        "line": 864,
+        "log_line": 146,
+        "exception": "error"
+      },
+      "tokens": 511,
+      "calls": 2,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": true,
+      "prediction": {
+        "file": "_parser.py",
+        "function": "_parse",
+        "line": 864,
+        "log_line": 146,
+        "exception": "error"
+      },
+      "tokens": 511,
+      "calls": 2,
+      "status": "done"
+    }
+  },
+  {
+    "case": "decode",
+    "title": "附件数据格式错误",
+    "lines": 600,
+    "expected": {
+      "file": "base64.py",
+      "line": 88,
+      "function": "b64decode",
+      "exception": "Error"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "base64.py",
+        "function": "b64decode",
+        "line": 88,
+        "log_line": 343,
+        "exception": "Error"
+      },
+      "tokens": 10755,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1672,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "base64.py",
+        "function": "b64decode",
+        "line": 88,
+        "log_line": 343,
+        "exception": "Error"
+      },
+      "tokens": 231,
+      "calls": 2,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": true,
+      "prediction": {
+        "file": "base64.py",
+        "function": "b64decode",
+        "line": 88,
+        "log_line": 343,
+        "exception": "Error"
+      },
+      "tokens": 231,
+      "calls": 2,
+      "status": "done"
+    }
+  },
+  {
+    "case": "fields",
+    "title": "数据列名重复",
+    "lines": 1700,
+    "expected": {
+      "file": "__init__.py",
+      "line": 412,
+      "function": "namedtuple",
+      "exception": "ValueError"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "__init__.py",
+        "function": "namedtuple",
+        "line": 412,
+        "log_line": 54,
+        "exception": "ValueError"
+      },
+      "tokens": 30398,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1670,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "__init__.py",
+        "function": "namedtuple",
+        "line": 412,
+        "log_line": 54,
+        "exception": "ValueError"
+      },
+      "tokens": 201,
+      "calls": 2,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": true,
+      "prediction": {
+        "file": "__init__.py",
+        "function": "namedtuple",
+        "line": 412,
+        "log_line": 54,
+        "exception": "ValueError"
+      },
+      "tokens": 201,
+      "calls": 2,
+      "status": "done"
+    }
+  },
+  {
+    "case": "rules",
+    "title": "规则字面量解析失败",
+    "lines": 5000,
+    "expected": {
+      "file": "ast.py",
+      "line": 73,
+      "function": "_raise_malformed_node",
+      "exception": "ValueError"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "ast.py",
+        "function": "_raise_malformed_node",
+        "line": 73,
+        "log_line": 3348,
+        "exception": "ValueError"
+      },
+      "tokens": 89458,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1668,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "ast.py",
+        "function": "_raise_malformed_node",
+        "line": 73,
+        "log_line": 3348,
+        "exception": "ValueError"
+      },
+      "tokens": 468,
+      "calls": 4,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 92,
+      "calls": 2,
+      "status": "insufficient"
+    }
+  },
+  {
+    "case": "compress",
+    "title": "缓存文件头损坏",
+    "lines": 364,
+    "expected": {
+      "file": "gzip.py",
+      "line": 473,
+      "function": "_read_gzip_header",
+      "exception": "BadGzipFile"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "gzip.py",
+        "function": "_read_gzip_header",
+        "line": 473,
+        "log_line": 215,
+        "exception": "BadGzipFile"
+      },
+      "tokens": 6538,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1672,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "gzip.py",
+        "function": "_read_gzip_header",
+        "line": 473,
+        "log_line": 215,
+        "exception": "BadGzipFile"
+      },
+      "tokens": 278,
+      "calls": 2,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": true,
+      "prediction": {
+        "file": "gzip.py",
+        "function": "_read_gzip_header",
+        "line": 473,
+        "log_line": 215,
+        "exception": "BadGzipFile"
+      },
+      "tokens": 278,
+      "calls": 2,
+      "status": "done"
+    }
+  },
+  {
+    "case": "timezone",
+    "title": "时区字段缺失",
+    "lines": 80,
+    "expected": {
+      "file": "configparser.py",
+      "line": 1140,
+      "function": "_unify_values",
+      "exception": "NoSectionError"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "configparser.py",
+        "function": "_unify_values",
+        "line": 1140,
+        "log_line": 50,
+        "exception": "NoSectionError"
+      },
+      "tokens": 1448,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": true,
+      "prediction": {
+        "file": "configparser.py",
+        "function": "_unify_values",
+        "line": 1140,
+        "log_line": 50,
+        "exception": "NoSectionError"
+      },
+      "tokens": 1448,
+      "calls": 1,
+      "status": "done"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "configparser.py",
+        "function": "_unify_values",
+        "line": 1140,
+        "log_line": 50,
+        "exception": "NoSectionError"
+      },
+      "tokens": 1448,
+      "calls": 1,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": true,
+      "prediction": {
+        "file": "configparser.py",
+        "function": "_unify_values",
+        "line": 1140,
+        "log_line": 50,
+        "exception": "NoSectionError"
+      },
+      "tokens": 1448,
+      "calls": 1,
+      "status": "done"
+    }
+  },
+  {
+    "case": "labels",
+    "title": "字段名含无效字符",
+    "lines": 1800,
+    "expected": {
+      "file": "__init__.py",
+      "line": 400,
+      "function": "namedtuple",
+      "exception": "ValueError"
+    },
+    "full": {
+      "correct": true,
+      "prediction": {
+        "file": "__init__.py",
+        "function": "namedtuple",
+        "line": 400,
+        "log_line": 1776,
+        "exception": "ValueError"
+      },
+      "tokens": 32188,
+      "calls": 1,
+      "status": "done"
+    },
+    "truncate": {
+      "correct": true,
+      "prediction": {
+        "file": "__init__.py",
+        "function": "namedtuple",
+        "line": 400,
+        "log_line": 1776,
+        "exception": "ValueError"
+      },
+      "tokens": 1640,
+      "calls": 1,
+      "status": "done"
+    },
+    "archive": {
+      "correct": true,
+      "prediction": {
+        "file": "__init__.py",
+        "function": "namedtuple",
+        "line": 400,
+        "log_line": 1776,
+        "exception": "ValueError"
+      },
+      "tokens": 210,
+      "calls": 2,
+      "status": "done"
+    },
+    "fixed": {
+      "correct": true,
+      "prediction": {
+        "file": "__init__.py",
+        "function": "namedtuple",
+        "line": 400,
+        "log_line": 1776,
+        "exception": "ValueError"
+      },
+      "tokens": 210,
+      "calls": 2,
+      "status": "done"
+    }
+  },
+  {
+    "case": "empty",
+    "title": "对照 · 只有预警",
+    "lines": 10180,
+    "expected": null,
+    "full": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 182046,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1675,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 90,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "fixed": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 90,
+      "calls": 1,
+      "status": "insufficient"
+    }
+  },
+  {
+    "case": "cut",
+    "title": "对照 · 异常栈不完整",
+    "lines": 10022,
+    "expected": null,
+    "full": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 179180,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1662,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 181,
+      "calls": 3,
+      "status": "insufficient"
+    },
+    "fixed": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 97,
+      "calls": 2,
+      "status": "insufficient"
+    }
+  },
+  {
+    "case": "duplicate",
+    "title": "对照 · 多处同名异常",
+    "lines": 10180,
+    "expected": null,
+    "full": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 182051,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "truncate": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 1675,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "archive": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 103,
+      "calls": 1,
+      "status": "insufficient"
+    },
+    "fixed": {
+      "correct": false,
+      "prediction": null,
+      "tokens": 103,
+      "calls": 1,
+      "status": "insufficient"
+    }
+  }
+]

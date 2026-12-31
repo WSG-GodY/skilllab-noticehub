@@ -1,0 +1,59 @@
+{
+  "scope": "Controlled Python exceptions embedded in synthetic build logs; final frame scored against Python traceback, no generator LLM.",
+  "n": 16,
+  "negative": 3,
+  "chars_per_result": 4096,
+  "full_frames": [
+    "file",
+    "function",
+    "line",
+    "exception"
+  ],
+  "repeated_resume": 8,
+  "full": {
+    "correct": 16,
+    "calls": 16,
+    "tokens": 717112,
+    "refused": 3,
+    "failures": []
+  },
+  "truncate": {
+    "correct": 4,
+    "calls": 16,
+    "tokens": 26396,
+    "refused": 3,
+    "failures": [
+      "manifest",
+      "bundle",
+      "query",
+      "config",
+      "artifact",
+      "format",
+      "level",
+      "policy",
+      "decode",
+      "fields",
+      "rules",
+      "compress"
+    ]
+  },
+  "archive": {
+    "correct": 16,
+    "calls": 35,
+    "tokens": 7027,
+    "refused": 3,
+    "failures": []
+  },
+  "fixed": {
+    "correct": 12,
+    "calls": 30,
+    "tokens": 6021,
+    "refused": 3,
+    "failures": [
+      "manifest",
+      "format",
+      "level",
+      "rules"
+    ]
+  }
+}

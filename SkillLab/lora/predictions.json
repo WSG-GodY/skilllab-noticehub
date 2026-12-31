@@ -1,0 +1,242 @@
+[
+  {
+    "split": "test",
+    "template": "test0-0",
+    "request": "Grep for the fragment stale lock in yesterday's output.",
+    "tool": "search_log",
+    "base": "search_log",
+    "lora": "search_log"
+  },
+  {
+    "split": "test",
+    "template": "test0-0",
+    "request": "Grep for the fragment invalid slot in yesterday's output.",
+    "tool": "search_log",
+    "base": "search_log",
+    "lora": "read_lines"
+  },
+  {
+    "split": "test",
+    "template": "test0-1",
+    "request": "List every record mentioning retry exhausted.",
+    "tool": "search_log",
+    "base": "search_log",
+    "lora": "search_log"
+  },
+  {
+    "split": "test",
+    "template": "test0-1",
+    "request": "List every record mentioning buffer empty.",
+    "tool": "search_log",
+    "base": "search_log",
+    "lora": "search_log"
+  },
+  {
+    "split": "test",
+    "template": "test0-2",
+    "request": "Did the trace ever emit broken pipe?",
+    "tool": "search_log",
+    "base": "search_log",
+    "lora": "search_log"
+  },
+  {
+    "split": "test",
+    "template": "test0-2",
+    "request": "Did the trace ever emit stale lock?",
+    "tool": "search_log",
+    "base": "search_log",
+    "lora": "search_log"
+  },
+  {
+    "split": "test",
+    "template": "test0-3",
+    "request": "Identify the position of invalid slot in the application logs.",
+    "tool": "search_log",
+    "base": "search_log",
+    "lora": "search_log"
+  },
+  {
+    "split": "test",
+    "template": "test0-3",
+    "request": "Identify the position of retry exhausted in the application logs.",
+    "tool": "search_log",
+    "base": "search_log",
+    "lora": "search_log"
+  },
+  {
+    "split": "test",
+    "template": "test0-4",
+    "request": "Pull the log hits for keyword buffer empty.",
+    "tool": "search_log",
+    "base": "search_log",
+    "lora": "search_log"
+  },
+  {
+    "split": "test",
+    "template": "test0-4",
+    "request": "Pull the log hits for keyword broken pipe.",
+    "tool": "search_log",
+    "base": "search_log",
+    "lora": "search_log"
+  },
+  {
+    "split": "test",
+    "template": "test1-0",
+    "request": "Fetch the next few records after line 7300.",
+    "tool": "read_lines",
+    "base": "search_log",
+    "lora": "read_lines"
+  },
+  {
+    "split": "test",
+    "template": "test1-0",
+    "request": "Fetch the next few records after line 7337.",
+    "tool": "read_lines",
+    "base": "search_log",
+    "lora": "read_lines"
+  },
+  {
+    "split": "test",
+    "template": "test1-1",
+    "request": "I need a verbatim snippet at row 7374.",
+    "tool": "read_lines",
+    "base": "search_log",
+    "lora": "read_lines"
+  },
+  {
+    "split": "test",
+    "template": "test1-1",
+    "request": "I need a verbatim snippet at row 7411.",
+    "tool": "read_lines",
+    "base": "search_log",
+    "lora": "read_lines"
+  },
+  {
+    "split": "test",
+    "template": "test1-2",
+    "request": "Inspect log offsets 7448 through 7454.",
+    "tool": "read_lines",
+    "base": "search_log",
+    "lora": "read_lines"
+  },
+  {
+    "split": "test",
+    "template": "test1-2",
+    "request": "Inspect log offsets 7485 through 7491.",
+    "tool": "read_lines",
+    "base": "search_log",
+    "lora": "read_lines"
+  },
+  {
+    "split": "test",
+    "template": "test1-3",
+    "request": "Return the neighbors of entry number 7522.",
+    "tool": "read_lines",
+    "base": "search_log",
+    "lora": "read_lines"
+  },
+  {
+    "split": "test",
+    "template": "test1-3",
+    "request": "Return the neighbors of entry number 7559.",
+    "tool": "read_lines",
+    "base": "search_log",
+    "lora": "read_lines"
+  },
+  {
+    "split": "test",
+    "template": "test1-4",
+    "request": "Expand the region surrounding log line 7596.",
+    "tool": "read_lines",
+    "base": "search_log",
+    "lora": "read_lines"
+  },
+  {
+    "split": "test",
+    "template": "test1-4",
+    "request": "Expand the region surrounding log line 7633.",
+    "tool": "read_lines",
+    "base": "search_log",
+    "lora": "read_lines"
+  },
+  {
+    "split": "test",
+    "template": "test2-0",
+    "request": "Take me to the Python implementation of verify_ticket.",
+    "tool": "lookup_symbol",
+    "base": "search_log",
+    "lora": "lookup_symbol"
+  },
+  {
+    "split": "test",
+    "template": "test2-0",
+    "request": "Take me to the Python implementation of notify_subscribers.",
+    "tool": "lookup_symbol",
+    "base": "search_log",
+    "lora": "lookup_symbol"
+  },
+  {
+    "split": "test",
+    "template": "test2-1",
+    "request": "Resolve the source location of open_stream.",
+    "tool": "lookup_symbol",
+    "base": "search_log",
+    "lora": "read_lines"
+  },
+  {
+    "split": "test",
+    "template": "test2-1",
+    "request": "Resolve the source location of rotate_blob.",
+    "tool": "lookup_symbol",
+    "base": "search_log",
+    "lora": "search_log"
+  },
+  {
+    "split": "test",
+    "template": "test2-2",
+    "request": "In which module is collect_metrics declared?",
+    "tool": "lookup_symbol",
+    "base": "search_log",
+    "lora": "lookup_symbol"
+  },
+  {
+    "split": "test",
+    "template": "test2-2",
+    "request": "In which module is verify_ticket declared?",
+    "tool": "lookup_symbol",
+    "base": "search_log",
+    "lora": "lookup_symbol"
+  },
+  {
+    "split": "test",
+    "template": "test2-3",
+    "request": "Retrieve source lines for the routine called notify_subscribers.",
+    "tool": "lookup_symbol",
+    "base": "search_log",
+    "lora": "lookup_symbol"
+  },
+  {
+    "split": "test",
+    "template": "test2-3",
+    "request": "Retrieve source lines for the routine called open_stream.",
+    "tool": "lookup_symbol",
+    "base": "search_log",
+    "lora": "search_log"
+  },
+  {
+    "split": "test",
+    "template": "test2-4",
+    "request": "Trace the definition site of rotate_blob in this repository.",
+    "tool": "lookup_symbol",
+    "base": "search_log",
+    "lora": "lookup_symbol"
+  },
+  {
+    "split": "test",
+    "template": "test2-4",
+    "request": "Trace the definition site of collect_metrics in this repository.",
+    "tool": "lookup_symbol",
+    "base": "search_log",
+    "lora": "lookup_symbol"
+  }
+]

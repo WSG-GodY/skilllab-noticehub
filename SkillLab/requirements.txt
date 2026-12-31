@@ -1,0 +1,3 @@
+# CPython 3.12, same GEPA revision as the reference results.
+tokenizers==0.21.4
+gepa @ https://github.com/gepa-ai/gepa/archive/787d151907eaed16c68385b7e00fefbb2b8cf937.zip

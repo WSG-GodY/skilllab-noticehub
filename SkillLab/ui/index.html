@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkillLab · 排障工作台</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></symbol>
+<symbol id="start" viewBox="0 0 24 24"><path d="M7 4 20 12 7 20Z" fill="currentColor" stroke-width="1.5"/></symbol>
+<symbol id="terminal" viewBox="0 0 24 24"><path d="m4 6 6 6-6 6m9 0h7"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></symbol>
+<symbol id="branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="17" r="2"/><circle cx="6" cy="19" r="2"/><path d="M6 7v10m0-9c0 8 12 0 12 7"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></symbol>
+</svg>
+<header>
+<div class="container bar">
+<svg class="logo" aria-hidden="true" viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#04b597"/><path d="m9 14 10-6 10 6-10 6-10-6ZM9 20l10 6 10-6M9 26l10 6 10-6" stroke="white" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<div class="brand">SkillLab</div><b class="divider"></b><h1>排障工作台</h1>
+<span id="net" class="net" role="status">连接中</span>
+</div>
+</header>
+<main class="container">
+<section class="panel controls" aria-labelledby="tasks">
+<h2 id="tasks">新建排障任务</h2>
+<div class="configure">
+<label class="selectBox">故障案例
+<span class="pick"><select id="caseSelect" disabled aria-label="故障案例"><option>正在加载案例…</option></select><svg><use href="#chevron"/></svg></span>
+</label>
+<div><span id="method">工具结果回传策略</span>
+<div class="toggle" role="group" aria-labelledby="method">
+<button id="mode-archive" data-mode="archive" aria-pressed="true">按需取证</button>
+<button id="mode-incremental" data-mode="incremental" aria-pressed="false">增量扩窗</button>
+<button id="mode-full" data-mode="full" aria-pressed="false">完整回传</button>
+<button id="mode-truncate" data-mode="truncate" aria-pressed="false">首尾截断</button>
+</div></div>
+<div class="go"><button class="primary" id="run" disabled><svg><use href="#start"/></svg><span>开始排障</span></button></div>
+</div>
+<div class="meta"><div id="caseInfo"></div><label id="pauseLabel"><input type="checkbox" id="pause">在归档后暂停</label></div>
+<div class="notice" id="error" hidden role="alert"><span></span><button id="retry">重试</button></div>
+</section>
+<section class="panel report" aria-label="任务结果">
+<div class="info">
+<div class="summary">
+<div class="statusline"><span id="status" data-state="idle" role="status">待运行</span><span id="current"></span></div>
+<h2 id="result">等待任务启动</h2>
+<p id="description">选择案例和策略后，点击「开始排障」查看异常位置与执行过程。</p>
+<p id="taskId" class="secondary" hidden></p>
+<button id="resume" class="primary" hidden><svg><use href="#start"/></svg>继续排障</button>
+</div>
+<dl class="metrics">
+<div><dt>工具调用</dt><dd id="calls">—</dd></div>
+<div><dt>回传 Token</dt><dd id="tokens">—</dd></div>
+</dl>
+</div>
+</section>
+<div class="grid">
+<section class="panel console" aria-labelledby="logs">
+<div class="sectionHead"><h2 id="logs"><svg><use href="#terminal"/></svg>日志原文</h2>
+<div class="actions">
+<button id="origin" title="回到本次运行的定位行" disabled><svg><use href="#pin"/></svg>回定位行</button>
+<button id="copyLog" title="复制当前片段" aria-label="复制当前片段" disabled><svg><use href="#copy"/></svg></button>
+</div></div>
+<div id="log" aria-label="日志原文片段" tabindex="0"><p class="empty">运行后在此查看日志片段</p></div>
+<form id="jumpForm" class="logFooter">
+<span id="range">按行回查</span>
+<div class="jump"><label for="line">行号</label><input type="number" id="line" min="1" step="1" inputmode="numeric" required disabled><button id="jump" type="submit" disabled>跳转 <svg><use href="#right"/></svg></button></div>
+</form>
+<p id="feedback" hidden role="status"></p>
+</section>
+<section class="panel history" aria-labelledby="timeline">
+<div class="sectionHead"><h2 id="timeline"><svg><use href="#branch"/></svg>执行轨迹</h2><span id="count"></span></div>
+<ol id="steps"></ol><p id="stepEmpty" class="empty">暂无工具执行记录</p>
+</section>
+</div>
+<footer>本机演示使用受控异常与模拟背景日志。回传 Token 统计范围以当前任务为准。</footer>
+</main>
+</body></html>

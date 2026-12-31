@@ -1,0 +1,1207 @@
+[
+  {
+    "id": "test_00",
+    "request": {
+      "key": "QUEUE_71",
+      "trace": "t2529"
+    },
+    "expected": {
+      "event": 139,
+      "frame": 158,
+      "symbol": "check_test_00",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_00",
+      "ok": 0,
+      "calls": 2,
+      "errors": 1,
+      "tokens": 361,
+      "issue": "frame_missing",
+      "answer": null
+    },
+    "evolved": {
+      "id": "test_00",
+      "ok": 0,
+      "calls": 2,
+      "errors": 1,
+      "tokens": 198,
+      "issue": "frame_missing",
+      "answer": null
+    }
+  },
+  {
+    "id": "test_01",
+    "request": {
+      "key": "QUEUE_72",
+      "trace": "t7031"
+    },
+    "expected": {
+      "event": 222,
+      "frame": 226,
+      "symbol": "check_test_01",
+      "source_line": 7
+    },
+    "seed": {
+      "id": "test_01",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 470,
+      "issue": "wrong_symbol",
+      "answer": {
+        "event": 222,
+        "frame": 226,
+        "symbol": "stage0_test_01",
+        "source_line": 4
+      }
+    },
+    "evolved": {
+      "id": "test_01",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 325,
+      "issue": "wrong_symbol",
+      "answer": {
+        "event": 222,
+        "frame": 226,
+        "symbol": "stage0_test_01",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_02",
+    "request": {
+      "key": "WRITE_73",
+      "trace": "t6251"
+    },
+    "expected": {
+      "event": 10001,
+      "frame": 10007,
+      "symbol": "check_test_02",
+      "source_line": 10
+    },
+    "seed": {
+      "id": "test_02",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 457,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 9963,
+        "frame": 9964,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_02",
+      "ok": 1,
+      "calls": 5,
+      "errors": 0,
+      "tokens": 505,
+      "issue": "ok",
+      "answer": {
+        "event": 10001,
+        "frame": 10007,
+        "symbol": "check_test_02",
+        "source_line": 10
+      }
+    }
+  },
+  {
+    "id": "test_03",
+    "request": {
+      "key": "SYNC_74",
+      "trace": "t8577"
+    },
+    "expected": {
+      "event": 215,
+      "frame": 217,
+      "symbol": "check_test_03",
+      "source_line": 13
+    },
+    "seed": {
+      "id": "test_03",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 470,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 177,
+        "frame": 178,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_03",
+      "ok": 1,
+      "calls": 6,
+      "errors": 0,
+      "tokens": 606,
+      "issue": "ok",
+      "answer": {
+        "event": 215,
+        "frame": 217,
+        "symbol": "check_test_03",
+        "source_line": 13
+      }
+    }
+  },
+  {
+    "id": "test_04",
+    "request": {
+      "key": "SYNC_75",
+      "trace": "t9922"
+    },
+    "expected": {
+      "event": 162,
+      "frame": 163,
+      "symbol": "check_test_04",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_04",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 445,
+      "issue": "ok",
+      "answer": {
+        "event": 162,
+        "frame": 163,
+        "symbol": "check_test_04",
+        "source_line": 4
+      }
+    },
+    "evolved": {
+      "id": "test_04",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 303,
+      "issue": "ok",
+      "answer": {
+        "event": 162,
+        "frame": 163,
+        "symbol": "check_test_04",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_05",
+    "request": {
+      "key": "QUEUE_76",
+      "trace": "t2220"
+    },
+    "expected": {
+      "event": 500,
+      "frame": 502,
+      "symbol": "check_test_05",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_05",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 469,
+      "issue": "ok",
+      "answer": {
+        "event": 500,
+        "frame": 502,
+        "symbol": "check_test_05",
+        "source_line": 4
+      }
+    },
+    "evolved": {
+      "id": "test_05",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 327,
+      "issue": "ok",
+      "answer": {
+        "event": 500,
+        "frame": 502,
+        "symbol": "check_test_05",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_06",
+    "request": {
+      "key": "WRITE_77",
+      "trace": "t8677"
+    },
+    "expected": {
+      "event": 126,
+      "frame": 127,
+      "symbol": "check_test_06",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_06",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 435,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 88,
+        "frame": 89,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_06",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 331,
+      "issue": "ok",
+      "answer": {
+        "event": 126,
+        "frame": 127,
+        "symbol": "check_test_06",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_07",
+    "request": {
+      "key": "WRITE_78",
+      "trace": "t9165"
+    },
+    "expected": {
+      "event": 185,
+      "frame": 187,
+      "symbol": "check_test_07",
+      "source_line": 7
+    },
+    "seed": {
+      "id": "test_07",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 469,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 147,
+        "frame": 148,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_07",
+      "ok": 1,
+      "calls": 4,
+      "errors": 0,
+      "tokens": 438,
+      "issue": "ok",
+      "answer": {
+        "event": 185,
+        "frame": 187,
+        "symbol": "check_test_07",
+        "source_line": 7
+      }
+    }
+  },
+  {
+    "id": "test_08",
+    "request": {
+      "key": "FETCH_79",
+      "trace": "t9775"
+    },
+    "expected": {
+      "event": 169,
+      "frame": 176,
+      "symbol": "check_test_08",
+      "source_line": 7
+    },
+    "seed": {
+      "id": "test_08",
+      "ok": 0,
+      "calls": 2,
+      "errors": 1,
+      "tokens": 360,
+      "issue": "frame_missing",
+      "answer": null
+    },
+    "evolved": {
+      "id": "test_08",
+      "ok": 1,
+      "calls": 4,
+      "errors": 0,
+      "tokens": 385,
+      "issue": "ok",
+      "answer": {
+        "event": 169,
+        "frame": 176,
+        "symbol": "check_test_08",
+        "source_line": 7
+      }
+    }
+  },
+  {
+    "id": "test_09",
+    "request": {
+      "key": "WRITE_80",
+      "trace": "t6882"
+    },
+    "expected": {
+      "event": 173,
+      "frame": 177,
+      "symbol": "check_test_09",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_09",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 470,
+      "issue": "ok",
+      "answer": {
+        "event": 173,
+        "frame": 177,
+        "symbol": "check_test_09",
+        "source_line": 4
+      }
+    },
+    "evolved": {
+      "id": "test_09",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 327,
+      "issue": "ok",
+      "answer": {
+        "event": 173,
+        "frame": 177,
+        "symbol": "check_test_09",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_10",
+    "request": {
+      "key": "WRITE_81",
+      "trace": "t7785"
+    },
+    "expected": {
+      "event": 189,
+      "frame": 190,
+      "symbol": "check_test_10",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_10",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 446,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 151,
+        "frame": 152,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_10",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 332,
+      "issue": "ok",
+      "answer": {
+        "event": 189,
+        "frame": 190,
+        "symbol": "check_test_10",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_11",
+    "request": {
+      "key": "WRITE_82",
+      "trace": "t9126"
+    },
+    "expected": {
+      "event": 224,
+      "frame": 231,
+      "symbol": "check_test_11",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_11",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 469,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 186,
+        "frame": 187,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_11",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 356,
+      "issue": "ok",
+      "answer": {
+        "event": 224,
+        "frame": 231,
+        "symbol": "check_test_11",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_12",
+    "request": {
+      "key": "SYNC_83",
+      "trace": "t7359"
+    },
+    "expected": {
+      "event": 162,
+      "frame": 166,
+      "symbol": "check_test_12",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_12",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 445,
+      "issue": "ok",
+      "answer": {
+        "event": 162,
+        "frame": 166,
+        "symbol": "check_test_12",
+        "source_line": 4
+      }
+    },
+    "evolved": {
+      "id": "test_12",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 303,
+      "issue": "ok",
+      "answer": {
+        "event": 162,
+        "frame": 166,
+        "symbol": "check_test_12",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_13",
+    "request": {
+      "key": "QUEUE_84",
+      "trace": "t2440"
+    },
+    "expected": {
+      "event": 121,
+      "frame": 131,
+      "symbol": "check_test_13",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_13",
+      "ok": 0,
+      "calls": 2,
+      "errors": 1,
+      "tokens": 382,
+      "issue": "frame_missing",
+      "answer": null
+    },
+    "evolved": {
+      "id": "test_13",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 326,
+      "issue": "ok",
+      "answer": {
+        "event": 121,
+        "frame": 131,
+        "symbol": "check_test_13",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_14",
+    "request": {
+      "key": "FETCH_85",
+      "trace": "t1402"
+    },
+    "expected": {
+      "event": 145,
+      "frame": 152,
+      "symbol": "check_test_14",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_14",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 446,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 107,
+        "frame": 108,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_14",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 332,
+      "issue": "ok",
+      "answer": {
+        "event": 145,
+        "frame": 152,
+        "symbol": "check_test_14",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_15",
+    "request": {
+      "key": "SYNC_86",
+      "trace": "t2569"
+    },
+    "expected": {
+      "event": 429,
+      "frame": 430,
+      "symbol": "check_test_15",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_15",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 471,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 391,
+        "frame": 392,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_15",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 356,
+      "issue": "ok",
+      "answer": {
+        "event": 429,
+        "frame": 430,
+        "symbol": "check_test_15",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_16",
+    "request": {
+      "key": "WRITE_87",
+      "trace": "t8554"
+    },
+    "expected": {
+      "event": 356,
+      "frame": 357,
+      "symbol": "check_test_16",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_16",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 445,
+      "issue": "ok",
+      "answer": {
+        "event": 356,
+        "frame": 357,
+        "symbol": "check_test_16",
+        "source_line": 4
+      }
+    },
+    "evolved": {
+      "id": "test_16",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 303,
+      "issue": "ok",
+      "answer": {
+        "event": 356,
+        "frame": 357,
+        "symbol": "check_test_16",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_17",
+    "request": {
+      "key": "FETCH_88",
+      "trace": "t2645"
+    },
+    "expected": {
+      "event": 308,
+      "frame": 309,
+      "symbol": "check_test_17",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_17",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 472,
+      "issue": "ok",
+      "answer": {
+        "event": 308,
+        "frame": 309,
+        "symbol": "check_test_17",
+        "source_line": 4
+      }
+    },
+    "evolved": {
+      "id": "test_17",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 327,
+      "issue": "ok",
+      "answer": {
+        "event": 308,
+        "frame": 309,
+        "symbol": "check_test_17",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_18",
+    "request": {
+      "key": "SYNC_89",
+      "trace": "t1698"
+    },
+    "expected": {
+      "event": 173,
+      "frame": 175,
+      "symbol": "check_test_18",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_18",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 444,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 135,
+        "frame": 136,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_18",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 332,
+      "issue": "ok",
+      "answer": {
+        "event": 173,
+        "frame": 175,
+        "symbol": "check_test_18",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_19",
+    "request": {
+      "key": "WRITE_90",
+      "trace": "t1894"
+    },
+    "expected": {
+      "event": 181,
+      "frame": 185,
+      "symbol": "check_test_19",
+      "source_line": 7
+    },
+    "seed": {
+      "id": "test_19",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 470,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 143,
+        "frame": 144,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_19",
+      "ok": 1,
+      "calls": 4,
+      "errors": 0,
+      "tokens": 438,
+      "issue": "ok",
+      "answer": {
+        "event": 181,
+        "frame": 185,
+        "symbol": "check_test_19",
+        "source_line": 7
+      }
+    }
+  },
+  {
+    "id": "test_20",
+    "request": {
+      "key": "WRITE_91",
+      "trace": "t2409"
+    },
+    "expected": {
+      "event": 142,
+      "frame": 144,
+      "symbol": "check_test_20",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_20",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 447,
+      "issue": "ok",
+      "answer": {
+        "event": 142,
+        "frame": 144,
+        "symbol": "check_test_20",
+        "source_line": 4
+      }
+    },
+    "evolved": {
+      "id": "test_20",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 303,
+      "issue": "ok",
+      "answer": {
+        "event": 142,
+        "frame": 144,
+        "symbol": "check_test_20",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_21",
+    "request": {
+      "key": "QUEUE_92",
+      "trace": "t5936"
+    },
+    "expected": {
+      "event": 186,
+      "frame": 190,
+      "symbol": "check_test_21",
+      "source_line": 7
+    },
+    "seed": {
+      "id": "test_21",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 476,
+      "issue": "wrong_symbol",
+      "answer": {
+        "event": 186,
+        "frame": 190,
+        "symbol": "stage0_test_21",
+        "source_line": 4
+      }
+    },
+    "evolved": {
+      "id": "test_21",
+      "ok": 1,
+      "calls": 4,
+      "errors": 0,
+      "tokens": 409,
+      "issue": "ok",
+      "answer": {
+        "event": 186,
+        "frame": 190,
+        "symbol": "check_test_21",
+        "source_line": 7
+      }
+    }
+  },
+  {
+    "id": "test_22",
+    "request": {
+      "key": "SYNC_93",
+      "trace": "t4153"
+    },
+    "expected": {
+      "event": 134,
+      "frame": 144,
+      "symbol": "check_test_22",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_22",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 434,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 96,
+        "frame": 97,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_22",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 331,
+      "issue": "ok",
+      "answer": {
+        "event": 134,
+        "frame": 144,
+        "symbol": "check_test_22",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_23",
+    "request": {
+      "key": "WRITE_94",
+      "trace": "t3683"
+    },
+    "expected": {
+      "event": 245,
+      "frame": 255,
+      "symbol": "check_test_23",
+      "source_line": 10
+    },
+    "seed": {
+      "id": "test_23",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 469,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 207,
+        "frame": 208,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_23",
+      "ok": 1,
+      "calls": 5,
+      "errors": 0,
+      "tokens": 522,
+      "issue": "ok",
+      "answer": {
+        "event": 245,
+        "frame": 255,
+        "symbol": "check_test_23",
+        "source_line": 10
+      }
+    }
+  },
+  {
+    "id": "test_24",
+    "request": {
+      "key": "WRITE_95",
+      "trace": "t5901"
+    },
+    "expected": {
+      "event": 131,
+      "frame": 138,
+      "symbol": "check_test_24",
+      "source_line": 13
+    },
+    "seed": {
+      "id": "test_24",
+      "ok": 0,
+      "calls": 2,
+      "errors": 1,
+      "tokens": 361,
+      "issue": "frame_missing",
+      "answer": null
+    },
+    "evolved": {
+      "id": "test_24",
+      "ok": 1,
+      "calls": 6,
+      "errors": 0,
+      "tokens": 553,
+      "issue": "ok",
+      "answer": {
+        "event": 131,
+        "frame": 138,
+        "symbol": "check_test_24",
+        "source_line": 13
+      }
+    }
+  },
+  {
+    "id": "test_25",
+    "request": {
+      "key": "SYNC_96",
+      "trace": "t3092"
+    },
+    "expected": {
+      "event": 234,
+      "frame": 235,
+      "symbol": "check_test_25",
+      "source_line": 7
+    },
+    "seed": {
+      "id": "test_25",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 477,
+      "issue": "wrong_symbol",
+      "answer": {
+        "event": 234,
+        "frame": 235,
+        "symbol": "stage0_test_25",
+        "source_line": 4
+      }
+    },
+    "evolved": {
+      "id": "test_25",
+      "ok": 1,
+      "calls": 4,
+      "errors": 0,
+      "tokens": 409,
+      "issue": "ok",
+      "answer": {
+        "event": 234,
+        "frame": 235,
+        "symbol": "check_test_25",
+        "source_line": 7
+      }
+    }
+  },
+  {
+    "id": "test_26",
+    "request": {
+      "key": "SYNC_97",
+      "trace": "t9485"
+    },
+    "expected": {
+      "event": 112,
+      "frame": 119,
+      "symbol": "check_test_26",
+      "source_line": 13
+    },
+    "seed": {
+      "id": "test_26",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 436,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 74,
+        "frame": 75,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_26",
+      "ok": 1,
+      "calls": 6,
+      "errors": 0,
+      "tokens": 581,
+      "issue": "ok",
+      "answer": {
+        "event": 112,
+        "frame": 119,
+        "symbol": "check_test_26",
+        "source_line": 13
+      }
+    }
+  },
+  {
+    "id": "test_27",
+    "request": {
+      "key": "FETCH_98",
+      "trace": "t1474"
+    },
+    "expected": {
+      "event": 114,
+      "frame": 115,
+      "symbol": "check_test_27",
+      "source_line": 10
+    },
+    "seed": {
+      "id": "test_27",
+      "ok": 0,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 457,
+      "issue": "wrong_level",
+      "answer": {
+        "event": 76,
+        "frame": 77,
+        "symbol": "other",
+        "source_line": 1
+      }
+    },
+    "evolved": {
+      "id": "test_27",
+      "ok": 1,
+      "calls": 5,
+      "errors": 0,
+      "tokens": 520,
+      "issue": "ok",
+      "answer": {
+        "event": 114,
+        "frame": 115,
+        "symbol": "check_test_27",
+        "source_line": 10
+      }
+    }
+  },
+  {
+    "id": "test_28",
+    "request": {
+      "key": "WRITE_99",
+      "trace": "t4342"
+    },
+    "expected": {
+      "event": 385,
+      "frame": 389,
+      "symbol": "check_test_28",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_28",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 446,
+      "issue": "ok",
+      "answer": {
+        "event": 385,
+        "frame": 389,
+        "symbol": "check_test_28",
+        "source_line": 4
+      }
+    },
+    "evolved": {
+      "id": "test_28",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 303,
+      "issue": "ok",
+      "answer": {
+        "event": 385,
+        "frame": 389,
+        "symbol": "check_test_28",
+        "source_line": 4
+      }
+    }
+  },
+  {
+    "id": "test_29",
+    "request": {
+      "key": "WRITE_100",
+      "trace": "t6525"
+    },
+    "expected": {
+      "event": 181,
+      "frame": 185,
+      "symbol": "check_test_29",
+      "source_line": 4
+    },
+    "seed": {
+      "id": "test_29",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 476,
+      "issue": "ok",
+      "answer": {
+        "event": 181,
+        "frame": 185,
+        "symbol": "check_test_29",
+        "source_line": 4
+      }
+    },
+    "evolved": {
+      "id": "test_29",
+      "ok": 1,
+      "calls": 3,
+      "errors": 0,
+      "tokens": 331,
+      "issue": "ok",
+      "answer": {
+        "event": 181,
+        "frame": 185,
+        "symbol": "check_test_29",
+        "source_line": 4
+      }
+    }
+  }
+]

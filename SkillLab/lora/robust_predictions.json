@@ -1,0 +1,2288 @@
+[
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "logs",
+        "search"
+      ]
+    },
+    "entity": "cache_gate",
+    "family": "explicit",
+    "gold": "search_log",
+    "group": "explicit-0",
+    "hybrid": "search_log",
+    "lora": "read_lines",
+    "request": "Search the service logs for the exact string cache_gate.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "logs",
+        "search"
+      ]
+    },
+    "entity": "cache_gate_184",
+    "family": "explicit",
+    "gold": "search_log",
+    "group": "explicit-0",
+    "hybrid": "search_log",
+    "lora": "read_lines",
+    "request": "Search the service logs for the exact string cache_gate_184.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "context",
+        "line",
+        "read"
+      ],
+      "search_log": []
+    },
+    "entity": "cache_gate",
+    "family": "explicit",
+    "gold": "read_lines",
+    "group": "explicit-0",
+    "hybrid": "read_lines",
+    "lora": "search_log",
+    "request": "For the cache_gate incident, read log line 4129 in context.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "context",
+        "line",
+        "read"
+      ],
+      "search_log": []
+    },
+    "entity": "cache_gate_184",
+    "family": "explicit",
+    "gold": "read_lines",
+    "group": "explicit-0",
+    "hybrid": "read_lines",
+    "lora": "search_log",
+    "request": "For the cache_gate_184 incident, read log line 4129 in context.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "definition",
+        "function",
+        "python"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "cache_gate",
+    "family": "explicit",
+    "gold": "lookup_symbol",
+    "group": "explicit-0",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Locate the Python definition of the function cache_gate.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "definition",
+        "function",
+        "python"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "cache_gate_184",
+    "family": "explicit",
+    "gold": "lookup_symbol",
+    "group": "explicit-0",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Locate the Python definition of the function cache_gate_184.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "cache_gate",
+    "family": "question",
+    "gold": "search_log",
+    "group": "question-0",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "How often was cache_gate printed to the terminal?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "cache_gate_184",
+    "family": "question",
+    "gold": "search_log",
+    "group": "question-0",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "How often was cache_gate_184 printed to the terminal?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "near",
+        "print"
+      ],
+      "search_log": [
+        "did",
+        "job"
+      ]
+    },
+    "entity": "cache_gate",
+    "family": "question",
+    "gold": "read_lines",
+    "group": "question-0",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "What did the job print near row 4129 during cache_gate?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "near",
+        "print"
+      ],
+      "search_log": [
+        "did",
+        "job"
+      ]
+    },
+    "entity": "cache_gate_184",
+    "family": "question",
+    "gold": "read_lines",
+    "group": "question-0",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "What did the job print near row 4129 during cache_gate_184?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "body",
+        "source"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "cache_gate",
+    "family": "question",
+    "gold": "lookup_symbol",
+    "group": "question-0",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Which source module contains the body of cache_gate?",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "body",
+        "source"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "cache_gate_184",
+    "family": "question",
+    "gold": "lookup_symbol",
+    "group": "question-0",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Which source module contains the body of cache_gate_184?",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "all",
+        "console"
+      ]
+    },
+    "entity": "cache_gate",
+    "family": "terse",
+    "gold": "search_log",
+    "group": "terse-0",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "All console hits for cache_gate, please.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "all",
+        "console"
+      ]
+    },
+    "entity": "cache_gate_184",
+    "family": "terse",
+    "gold": "search_log",
+    "group": "terse-0",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "All console hits for cache_gate_184, please.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "five",
+        "lines",
+        "on"
+      ],
+      "search_log": []
+    },
+    "entity": "cache_gate",
+    "family": "terse",
+    "gold": "read_lines",
+    "group": "terse-0",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "cache_gate run, five lines centered on 4129.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "five",
+        "lines",
+        "on"
+      ],
+      "search_log": []
+    },
+    "entity": "cache_gate_184",
+    "family": "terse",
+    "gold": "read_lines",
+    "group": "terse-0",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "cache_gate_184 run, five lines centered on 4129.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "declaration"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "cache_gate",
+    "family": "terse",
+    "gold": "lookup_symbol",
+    "group": "terse-0",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "cache_gate declaration in the repo, please.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "declaration"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "cache_gate_184",
+    "family": "terse",
+    "gold": "lookup_symbol",
+    "group": "terse-0",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "cache_gate_184 declaration in the repo, please.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": [
+        "logs"
+      ]
+    },
+    "entity": "cache_gate",
+    "family": "distractor",
+    "gold": "search_log",
+    "group": "distractor-0",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "Line 4129 names cache_gate. Find every other occurrence in the logs.",
+    "rule": "confirm"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": [
+        "logs"
+      ]
+    },
+    "entity": "cache_gate_184",
+    "family": "distractor",
+    "gold": "search_log",
+    "group": "distractor-0",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "Line 4129 names cache_gate_184. Find every other occurrence in the logs.",
+    "rule": "confirm"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "give",
+        "line",
+        "lines",
+        "me",
+        "raw"
+      ],
+      "search_log": []
+    },
+    "entity": "cache_gate",
+    "family": "distractor",
+    "gold": "read_lines",
+    "group": "distractor-0",
+    "hybrid": "read_lines",
+    "lora": "lookup_symbol",
+    "request": "Line 4129 names cache_gate. Give me the raw lines immediately below it.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "give",
+        "line",
+        "lines",
+        "me",
+        "raw"
+      ],
+      "search_log": []
+    },
+    "entity": "cache_gate_184",
+    "family": "distractor",
+    "gold": "read_lines",
+    "group": "distractor-0",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "Line 4129 names cache_gate_184. Give me the raw lines immediately below it.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "function",
+        "implements"
+      ],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": []
+    },
+    "entity": "cache_gate",
+    "family": "distractor",
+    "gold": "lookup_symbol",
+    "group": "distractor-0",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Line 4129 names cache_gate. Open the function that implements it.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "function",
+        "implements"
+      ],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": []
+    },
+    "entity": "cache_gate_184",
+    "family": "distractor",
+    "gold": "lookup_symbol",
+    "group": "distractor-0",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Line 4129 names cache_gate_184. Open the function that implements it.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "function"
+      ],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": [
+        "all",
+        "logs"
+      ]
+    },
+    "entity": "cache_gate",
+    "family": "negation",
+    "gold": "search_log",
+    "group": "negation-0",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "Do not open the function cache_gate or jump to line 4129. Look for that name across all logs.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "function"
+      ],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": [
+        "all",
+        "logs"
+      ]
+    },
+    "entity": "cache_gate_184",
+    "family": "negation",
+    "gold": "search_log",
+    "group": "negation-0",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "Do not open the function cache_gate_184 or jump to line 4129. Look for that name across all logs.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line",
+        "text"
+      ],
+      "search_log": [
+        "search"
+      ]
+    },
+    "entity": "cache_gate",
+    "family": "negation",
+    "gold": "read_lines",
+    "group": "negation-0",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "Do not search for cache_gate. I only need the text surrounding log line 4129.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line",
+        "text"
+      ],
+      "search_log": [
+        "search"
+      ]
+    },
+    "entity": "cache_gate_184",
+    "family": "negation",
+    "gold": "read_lines",
+    "group": "negation-0",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "Do not search for cache_gate_184. I only need the text surrounding log line 4129.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line",
+        "me",
+        "read"
+      ],
+      "search_log": []
+    },
+    "entity": "cache_gate",
+    "family": "negation",
+    "gold": "lookup_symbol",
+    "group": "negation-0",
+    "hybrid": "read_lines",
+    "lora": "search_log",
+    "request": "Do not read line 4129 of the log. Take me to the implementation of cache_gate.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line",
+        "me",
+        "read"
+      ],
+      "search_log": []
+    },
+    "entity": "cache_gate_184",
+    "family": "negation",
+    "gold": "lookup_symbol",
+    "group": "negation-0",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "Do not read line 4129 of the log. Take me to the implementation of cache_gate_184.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "at"
+      ],
+      "search_log": [
+        "all",
+        "build",
+        "output"
+      ]
+    },
+    "entity": "cache_gate",
+    "family": "implicit",
+    "gold": "search_log",
+    "group": "implicit-0",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "The build first mentions cache_gate at record 4129. I need all mentions across the entire output.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "at"
+      ],
+      "search_log": [
+        "all",
+        "build",
+        "output"
+      ]
+    },
+    "entity": "cache_gate_184",
+    "family": "implicit",
+    "gold": "search_log",
+    "group": "implicit-0",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "The build first mentions cache_gate_184 at record 4129. I need all mentions across the entire output.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "build",
+        "entries"
+      ]
+    },
+    "entity": "cache_gate",
+    "family": "implicit",
+    "gold": "read_lines",
+    "group": "implicit-0",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "The build mentions cache_gate. I only need the three entries adjacent to record 4129.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "build",
+        "entries"
+      ]
+    },
+    "entity": "cache_gate_184",
+    "family": "implicit",
+    "gold": "read_lines",
+    "group": "implicit-0",
+    "hybrid": "search_log",
+    "lora": "read_lines",
+    "request": "The build mentions cache_gate_184. I only need the three entries adjacent to record 4129.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "is"
+      ],
+      "read_lines": [
+        "at"
+      ],
+      "search_log": [
+        "build"
+      ]
+    },
+    "entity": "cache_gate",
+    "family": "implicit",
+    "gold": "lookup_symbol",
+    "group": "implicit-0",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "The build mentions cache_gate at record 4129. Where in the codebase is this routine written?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "is"
+      ],
+      "read_lines": [
+        "at"
+      ],
+      "search_log": [
+        "build"
+      ]
+    },
+    "entity": "cache_gate_184",
+    "family": "implicit",
+    "gold": "lookup_symbol",
+    "group": "implicit-0",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "The build mentions cache_gate_184 at record 4129. Where in the codebase is this routine written?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "logs",
+        "search"
+      ]
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "explicit",
+    "gold": "search_log",
+    "group": "explicit-1",
+    "hybrid": "search_log",
+    "lora": "read_lines",
+    "request": "Search the service logs for the exact string FLUSH_PACKET.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "logs",
+        "search"
+      ]
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "explicit",
+    "gold": "search_log",
+    "group": "explicit-1",
+    "hybrid": "search_log",
+    "lora": "read_lines",
+    "request": "Search the service logs for the exact string FLUSH_PACKET_36.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "context",
+        "line",
+        "read"
+      ],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "explicit",
+    "gold": "read_lines",
+    "group": "explicit-1",
+    "hybrid": "read_lines",
+    "lora": "search_log",
+    "request": "For the FLUSH_PACKET incident, read log line 2917 in context.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "context",
+        "line",
+        "read"
+      ],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "explicit",
+    "gold": "read_lines",
+    "group": "explicit-1",
+    "hybrid": "read_lines",
+    "lora": "search_log",
+    "request": "For the FLUSH_PACKET_36 incident, read log line 2917 in context.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "definition",
+        "function",
+        "python"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "explicit",
+    "gold": "lookup_symbol",
+    "group": "explicit-1",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Locate the Python definition of the function FLUSH_PACKET.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "definition",
+        "function",
+        "python"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "explicit",
+    "gold": "lookup_symbol",
+    "group": "explicit-1",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Locate the Python definition of the function FLUSH_PACKET_36.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "question",
+    "gold": "search_log",
+    "group": "question-1",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "How often was FLUSH_PACKET printed to the terminal?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "question",
+    "gold": "search_log",
+    "group": "question-1",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "How often was FLUSH_PACKET_36 printed to the terminal?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "near",
+        "print"
+      ],
+      "search_log": [
+        "did",
+        "job"
+      ]
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "question",
+    "gold": "read_lines",
+    "group": "question-1",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "What did the job print near row 2917 during FLUSH_PACKET?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "near",
+        "print"
+      ],
+      "search_log": [
+        "did",
+        "job"
+      ]
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "question",
+    "gold": "read_lines",
+    "group": "question-1",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "What did the job print near row 2917 during FLUSH_PACKET_36?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "body",
+        "source"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "question",
+    "gold": "lookup_symbol",
+    "group": "question-1",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Which source module contains the body of FLUSH_PACKET?",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "body",
+        "source"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "question",
+    "gold": "lookup_symbol",
+    "group": "question-1",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Which source module contains the body of FLUSH_PACKET_36?",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "all",
+        "console"
+      ]
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "terse",
+    "gold": "search_log",
+    "group": "terse-1",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "All console hits for FLUSH_PACKET, please.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "all",
+        "console"
+      ]
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "terse",
+    "gold": "search_log",
+    "group": "terse-1",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "All console hits for FLUSH_PACKET_36, please.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "five",
+        "lines",
+        "on"
+      ],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "terse",
+    "gold": "read_lines",
+    "group": "terse-1",
+    "hybrid": "read_lines",
+    "lora": "lookup_symbol",
+    "request": "FLUSH_PACKET run, five lines centered on 2917.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "five",
+        "lines",
+        "on"
+      ],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "terse",
+    "gold": "read_lines",
+    "group": "terse-1",
+    "hybrid": "read_lines",
+    "lora": "lookup_symbol",
+    "request": "FLUSH_PACKET_36 run, five lines centered on 2917.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "declaration"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "terse",
+    "gold": "lookup_symbol",
+    "group": "terse-1",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "FLUSH_PACKET declaration in the repo, please.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "declaration"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "terse",
+    "gold": "lookup_symbol",
+    "group": "terse-1",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "FLUSH_PACKET_36 declaration in the repo, please.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": [
+        "logs"
+      ]
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "distractor",
+    "gold": "search_log",
+    "group": "distractor-1",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "Line 2917 names FLUSH_PACKET. Find every other occurrence in the logs.",
+    "rule": "confirm"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": [
+        "logs"
+      ]
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "distractor",
+    "gold": "search_log",
+    "group": "distractor-1",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "Line 2917 names FLUSH_PACKET_36. Find every other occurrence in the logs.",
+    "rule": "confirm"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "give",
+        "line",
+        "lines",
+        "me",
+        "raw"
+      ],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "distractor",
+    "gold": "read_lines",
+    "group": "distractor-1",
+    "hybrid": "read_lines",
+    "lora": "lookup_symbol",
+    "request": "Line 2917 names FLUSH_PACKET. Give me the raw lines immediately below it.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "give",
+        "line",
+        "lines",
+        "me",
+        "raw"
+      ],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "distractor",
+    "gold": "read_lines",
+    "group": "distractor-1",
+    "hybrid": "read_lines",
+    "lora": "lookup_symbol",
+    "request": "Line 2917 names FLUSH_PACKET_36. Give me the raw lines immediately below it.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "function",
+        "implements"
+      ],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "distractor",
+    "gold": "lookup_symbol",
+    "group": "distractor-1",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Line 2917 names FLUSH_PACKET. Open the function that implements it.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "function",
+        "implements"
+      ],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "distractor",
+    "gold": "lookup_symbol",
+    "group": "distractor-1",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Line 2917 names FLUSH_PACKET_36. Open the function that implements it.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "function"
+      ],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": [
+        "all",
+        "logs"
+      ]
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "negation",
+    "gold": "search_log",
+    "group": "negation-1",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "Do not open the function FLUSH_PACKET or jump to line 2917. Look for that name across all logs.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "function"
+      ],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": [
+        "all",
+        "logs"
+      ]
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "negation",
+    "gold": "search_log",
+    "group": "negation-1",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "Do not open the function FLUSH_PACKET_36 or jump to line 2917. Look for that name across all logs.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line",
+        "text"
+      ],
+      "search_log": [
+        "search"
+      ]
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "negation",
+    "gold": "read_lines",
+    "group": "negation-1",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "Do not search for FLUSH_PACKET. I only need the text surrounding log line 2917.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line",
+        "text"
+      ],
+      "search_log": [
+        "search"
+      ]
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "negation",
+    "gold": "read_lines",
+    "group": "negation-1",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "Do not search for FLUSH_PACKET_36. I only need the text surrounding log line 2917.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line",
+        "me",
+        "read"
+      ],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "negation",
+    "gold": "lookup_symbol",
+    "group": "negation-1",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "Do not read line 2917 of the log. Take me to the implementation of FLUSH_PACKET.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line",
+        "me",
+        "read"
+      ],
+      "search_log": []
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "negation",
+    "gold": "lookup_symbol",
+    "group": "negation-1",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "Do not read line 2917 of the log. Take me to the implementation of FLUSH_PACKET_36.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "at"
+      ],
+      "search_log": [
+        "all",
+        "build",
+        "output"
+      ]
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "implicit",
+    "gold": "search_log",
+    "group": "implicit-1",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "The build first mentions FLUSH_PACKET at record 2917. I need all mentions across the entire output.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "at"
+      ],
+      "search_log": [
+        "all",
+        "build",
+        "output"
+      ]
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "implicit",
+    "gold": "search_log",
+    "group": "implicit-1",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "The build first mentions FLUSH_PACKET_36 at record 2917. I need all mentions across the entire output.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "build",
+        "entries"
+      ]
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "implicit",
+    "gold": "read_lines",
+    "group": "implicit-1",
+    "hybrid": "search_log",
+    "lora": "read_lines",
+    "request": "The build mentions FLUSH_PACKET. I only need the three entries adjacent to record 2917.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "build",
+        "entries"
+      ]
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "implicit",
+    "gold": "read_lines",
+    "group": "implicit-1",
+    "hybrid": "search_log",
+    "lora": "read_lines",
+    "request": "The build mentions FLUSH_PACKET_36. I only need the three entries adjacent to record 2917.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "is"
+      ],
+      "read_lines": [
+        "at"
+      ],
+      "search_log": [
+        "build"
+      ]
+    },
+    "entity": "FLUSH_PACKET",
+    "family": "implicit",
+    "gold": "lookup_symbol",
+    "group": "implicit-1",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "The build mentions FLUSH_PACKET at record 2917. Where in the codebase is this routine written?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "is"
+      ],
+      "read_lines": [
+        "at"
+      ],
+      "search_log": [
+        "build"
+      ]
+    },
+    "entity": "FLUSH_PACKET_36",
+    "family": "implicit",
+    "gold": "lookup_symbol",
+    "group": "implicit-1",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "The build mentions FLUSH_PACKET_36 at record 2917. Where in the codebase is this routine written?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "logs",
+        "search"
+      ]
+    },
+    "entity": "emit_state",
+    "family": "explicit",
+    "gold": "search_log",
+    "group": "explicit-2",
+    "hybrid": "search_log",
+    "lora": "read_lines",
+    "request": "Search the service logs for the exact string emit_state.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "logs",
+        "search"
+      ]
+    },
+    "entity": "emit_state_529",
+    "family": "explicit",
+    "gold": "search_log",
+    "group": "explicit-2",
+    "hybrid": "search_log",
+    "lora": "read_lines",
+    "request": "Search the service logs for the exact string emit_state_529.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "context",
+        "line",
+        "read"
+      ],
+      "search_log": []
+    },
+    "entity": "emit_state",
+    "family": "explicit",
+    "gold": "read_lines",
+    "group": "explicit-2",
+    "hybrid": "read_lines",
+    "lora": "search_log",
+    "request": "For the emit_state incident, read log line 6091 in context.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "context",
+        "line",
+        "read"
+      ],
+      "search_log": []
+    },
+    "entity": "emit_state_529",
+    "family": "explicit",
+    "gold": "read_lines",
+    "group": "explicit-2",
+    "hybrid": "read_lines",
+    "lora": "search_log",
+    "request": "For the emit_state_529 incident, read log line 6091 in context.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "definition",
+        "function",
+        "python"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "emit_state",
+    "family": "explicit",
+    "gold": "lookup_symbol",
+    "group": "explicit-2",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Locate the Python definition of the function emit_state.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "definition",
+        "function",
+        "python"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "emit_state_529",
+    "family": "explicit",
+    "gold": "lookup_symbol",
+    "group": "explicit-2",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Locate the Python definition of the function emit_state_529.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "emit_state",
+    "family": "question",
+    "gold": "search_log",
+    "group": "question-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "How often was emit_state printed to the terminal?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "emit_state_529",
+    "family": "question",
+    "gold": "search_log",
+    "group": "question-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "How often was emit_state_529 printed to the terminal?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "near",
+        "print"
+      ],
+      "search_log": [
+        "did",
+        "job"
+      ]
+    },
+    "entity": "emit_state",
+    "family": "question",
+    "gold": "read_lines",
+    "group": "question-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "What did the job print near row 6091 during emit_state?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "near",
+        "print"
+      ],
+      "search_log": [
+        "did",
+        "job"
+      ]
+    },
+    "entity": "emit_state_529",
+    "family": "question",
+    "gold": "read_lines",
+    "group": "question-2",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "What did the job print near row 6091 during emit_state_529?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "body",
+        "source"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "emit_state",
+    "family": "question",
+    "gold": "lookup_symbol",
+    "group": "question-2",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Which source module contains the body of emit_state?",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "body",
+        "source"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "emit_state_529",
+    "family": "question",
+    "gold": "lookup_symbol",
+    "group": "question-2",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Which source module contains the body of emit_state_529?",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "all",
+        "console"
+      ]
+    },
+    "entity": "emit_state",
+    "family": "terse",
+    "gold": "search_log",
+    "group": "terse-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "All console hits for emit_state, please.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "all",
+        "console"
+      ]
+    },
+    "entity": "emit_state_529",
+    "family": "terse",
+    "gold": "search_log",
+    "group": "terse-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "All console hits for emit_state_529, please.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "five",
+        "lines",
+        "on"
+      ],
+      "search_log": []
+    },
+    "entity": "emit_state",
+    "family": "terse",
+    "gold": "read_lines",
+    "group": "terse-2",
+    "hybrid": "read_lines",
+    "lora": "lookup_symbol",
+    "request": "emit_state run, five lines centered on 6091.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "five",
+        "lines",
+        "on"
+      ],
+      "search_log": []
+    },
+    "entity": "emit_state_529",
+    "family": "terse",
+    "gold": "read_lines",
+    "group": "terse-2",
+    "hybrid": "read_lines",
+    "lora": "lookup_symbol",
+    "request": "emit_state_529 run, five lines centered on 6091.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "declaration"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "emit_state",
+    "family": "terse",
+    "gold": "lookup_symbol",
+    "group": "terse-2",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "emit_state declaration in the repo, please.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "declaration"
+      ],
+      "read_lines": [],
+      "search_log": []
+    },
+    "entity": "emit_state_529",
+    "family": "terse",
+    "gold": "lookup_symbol",
+    "group": "terse-2",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "emit_state_529 declaration in the repo, please.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": [
+        "logs"
+      ]
+    },
+    "entity": "emit_state",
+    "family": "distractor",
+    "gold": "search_log",
+    "group": "distractor-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "Line 6091 names emit_state. Find every other occurrence in the logs.",
+    "rule": "confirm"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": [
+        "logs"
+      ]
+    },
+    "entity": "emit_state_529",
+    "family": "distractor",
+    "gold": "search_log",
+    "group": "distractor-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "Line 6091 names emit_state_529. Find every other occurrence in the logs.",
+    "rule": "confirm"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "give",
+        "line",
+        "lines",
+        "me",
+        "raw"
+      ],
+      "search_log": []
+    },
+    "entity": "emit_state",
+    "family": "distractor",
+    "gold": "read_lines",
+    "group": "distractor-2",
+    "hybrid": "read_lines",
+    "lora": "search_log",
+    "request": "Line 6091 names emit_state. Give me the raw lines immediately below it.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "give",
+        "line",
+        "lines",
+        "me",
+        "raw"
+      ],
+      "search_log": []
+    },
+    "entity": "emit_state_529",
+    "family": "distractor",
+    "gold": "read_lines",
+    "group": "distractor-2",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "Line 6091 names emit_state_529. Give me the raw lines immediately below it.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "function",
+        "implements"
+      ],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": []
+    },
+    "entity": "emit_state",
+    "family": "distractor",
+    "gold": "lookup_symbol",
+    "group": "distractor-2",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Line 6091 names emit_state. Open the function that implements it.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "function",
+        "implements"
+      ],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": []
+    },
+    "entity": "emit_state_529",
+    "family": "distractor",
+    "gold": "lookup_symbol",
+    "group": "distractor-2",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "Line 6091 names emit_state_529. Open the function that implements it.",
+    "rule": "lookup_symbol"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "function"
+      ],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": [
+        "all",
+        "logs"
+      ]
+    },
+    "entity": "emit_state",
+    "family": "negation",
+    "gold": "search_log",
+    "group": "negation-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "Do not open the function emit_state or jump to line 6091. Look for that name across all logs.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "function"
+      ],
+      "read_lines": [
+        "line"
+      ],
+      "search_log": [
+        "all",
+        "logs"
+      ]
+    },
+    "entity": "emit_state_529",
+    "family": "negation",
+    "gold": "search_log",
+    "group": "negation-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "Do not open the function emit_state_529 or jump to line 6091. Look for that name across all logs.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line",
+        "text"
+      ],
+      "search_log": [
+        "search"
+      ]
+    },
+    "entity": "emit_state",
+    "family": "negation",
+    "gold": "read_lines",
+    "group": "negation-2",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "Do not search for emit_state. I only need the text surrounding log line 6091.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line",
+        "text"
+      ],
+      "search_log": [
+        "search"
+      ]
+    },
+    "entity": "emit_state_529",
+    "family": "negation",
+    "gold": "read_lines",
+    "group": "negation-2",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "Do not search for emit_state_529. I only need the text surrounding log line 6091.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line",
+        "me",
+        "read"
+      ],
+      "search_log": []
+    },
+    "entity": "emit_state",
+    "family": "negation",
+    "gold": "lookup_symbol",
+    "group": "negation-2",
+    "hybrid": "read_lines",
+    "lora": "search_log",
+    "request": "Do not read line 6091 of the log. Take me to the implementation of emit_state.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "line",
+        "me",
+        "read"
+      ],
+      "search_log": []
+    },
+    "entity": "emit_state_529",
+    "family": "negation",
+    "gold": "lookup_symbol",
+    "group": "negation-2",
+    "hybrid": "read_lines",
+    "lora": "read_lines",
+    "request": "Do not read line 6091 of the log. Take me to the implementation of emit_state_529.",
+    "rule": "read_lines"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "at"
+      ],
+      "search_log": [
+        "all",
+        "build",
+        "output"
+      ]
+    },
+    "entity": "emit_state",
+    "family": "implicit",
+    "gold": "search_log",
+    "group": "implicit-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "The build first mentions emit_state at record 6091. I need all mentions across the entire output.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [
+        "at"
+      ],
+      "search_log": [
+        "all",
+        "build",
+        "output"
+      ]
+    },
+    "entity": "emit_state_529",
+    "family": "implicit",
+    "gold": "search_log",
+    "group": "implicit-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "The build first mentions emit_state_529 at record 6091. I need all mentions across the entire output.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "build",
+        "entries"
+      ]
+    },
+    "entity": "emit_state",
+    "family": "implicit",
+    "gold": "read_lines",
+    "group": "implicit-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "The build mentions emit_state. I only need the three entries adjacent to record 6091.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [],
+      "read_lines": [],
+      "search_log": [
+        "build",
+        "entries"
+      ]
+    },
+    "entity": "emit_state_529",
+    "family": "implicit",
+    "gold": "read_lines",
+    "group": "implicit-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "The build mentions emit_state_529. I only need the three entries adjacent to record 6091.",
+    "rule": "search_log"
+  },
+  {
+    "arm": "control",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "is"
+      ],
+      "read_lines": [
+        "at"
+      ],
+      "search_log": [
+        "build"
+      ]
+    },
+    "entity": "emit_state",
+    "family": "implicit",
+    "gold": "lookup_symbol",
+    "group": "implicit-2",
+    "hybrid": "lookup_symbol",
+    "lora": "lookup_symbol",
+    "request": "The build mentions emit_state at record 6091. Where in the codebase is this routine written?",
+    "rule": "confirm"
+  },
+  {
+    "arm": "numbered",
+    "base": "search_log",
+    "clues": {
+      "lookup_symbol": [
+        "is"
+      ],
+      "read_lines": [
+        "at"
+      ],
+      "search_log": [
+        "build"
+      ]
+    },
+    "entity": "emit_state_529",
+    "family": "implicit",
+    "gold": "lookup_symbol",
+    "group": "implicit-2",
+    "hybrid": "search_log",
+    "lora": "search_log",
+    "request": "The build mentions emit_state_529 at record 6091. Where in the codebase is this routine written?",
+    "rule": "confirm"
+  }
+]

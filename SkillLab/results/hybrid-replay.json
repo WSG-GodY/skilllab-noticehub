@@ -1,0 +1,14 @@
+{
+  "tool": "search_log",
+  "result": [
+    {
+      "line": 9963,
+      "text": "WARN trace=t6251 code=WRITE_73"
+    },
+    {
+      "line": 10001,
+      "text": "ERROR trace=t6251 code=WRITE_73"
+    }
+  ],
+  "needs_confirmation": false
+}

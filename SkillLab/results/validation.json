@@ -1,0 +1,454 @@
+{
+  "edits": [
+    {
+      "reason": "wrong_level",
+      "from_spec": {
+        "compact": false,
+        "follow": false,
+        "match_trace": true,
+        "only_error": false,
+        "radius": 4
+      },
+      "to": {
+        "compact": false,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "feedback": {
+        "ok": 4,
+        "wrong_level": 12,
+        "wrong_symbol": 3,
+        "frame_missing": 5
+      }
+    },
+    {
+      "reason": "frame_missing",
+      "from_spec": {
+        "compact": false,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "to": {
+        "compact": false,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 8
+      },
+      "feedback": {
+        "frame_missing": 8,
+        "ok": 10,
+        "wrong_symbol": 6
+      }
+    },
+    {
+      "reason": "wrong_symbol",
+      "from_spec": {
+        "compact": false,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "to": {
+        "compact": false,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "feedback": {
+        "ok": 10,
+        "frame_missing": 8,
+        "wrong_symbol": 6
+      }
+    },
+    {
+      "reason": "reduce_window",
+      "from_spec": {
+        "compact": false,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "to": {
+        "compact": true,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "feedback": {
+        "ok": 10,
+        "wrong_symbol": 6,
+        "frame_missing": 8
+      }
+    },
+    {
+      "reason": "frame_missing",
+      "from_spec": {
+        "compact": false,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "to": {
+        "compact": false,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 8
+      },
+      "feedback": {
+        "ok": 16,
+        "frame_missing": 8
+      }
+    },
+    {
+      "reason": "frame_missing",
+      "from_spec": {
+        "compact": false,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 8
+      },
+      "to": {
+        "compact": false,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 16
+      },
+      "feedback": {
+        "frame_missing": 3,
+        "ok": 21
+      }
+    },
+    {
+      "reason": "reduce_window",
+      "from_spec": {
+        "compact": false,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 16
+      },
+      "to": {
+        "compact": true,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 16
+      },
+      "feedback": {
+        "ok": 24
+      }
+    },
+    {
+      "reason": "frame_missing",
+      "from_spec": {
+        "compact": true,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "to": {
+        "compact": true,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 8
+      },
+      "feedback": {
+        "frame_missing": 8,
+        "ok": 10,
+        "wrong_symbol": 6
+      }
+    },
+    {
+      "reason": "wrong_symbol",
+      "from_spec": {
+        "compact": true,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "to": {
+        "compact": true,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "feedback": {
+        "ok": 10,
+        "wrong_symbol": 6,
+        "frame_missing": 8
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": 0,
+      "spec": {
+        "compact": false,
+        "follow": false,
+        "match_trace": true,
+        "only_error": false,
+        "radius": 4
+      },
+      "parents": [
+        null
+      ],
+      "result": {
+        "n": 12,
+        "ok": 1,
+        "calls": 33,
+        "errors": 3,
+        "tokens": 5229,
+        "reasons": {
+          "ok": 1,
+          "frame_missing": 3,
+          "wrong_level": 6,
+          "wrong_symbol": 2
+        }
+      }
+    },
+    {
+      "id": 1,
+      "spec": {
+        "compact": false,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "parents": [
+        0
+      ],
+      "result": {
+        "n": 12,
+        "ok": 2,
+        "calls": 30,
+        "errors": 6,
+        "tokens": 5213,
+        "reasons": {
+          "ok": 2,
+          "frame_missing": 6,
+          "wrong_symbol": 4
+        }
+      }
+    },
+    {
+      "id": 2,
+      "spec": {
+        "compact": false,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 8
+      },
+      "parents": [
+        1
+      ],
+      "result": {
+        "n": 12,
+        "ok": 3,
+        "calls": 34,
+        "errors": 2,
+        "tokens": 7323,
+        "reasons": {
+          "ok": 3,
+          "frame_missing": 2,
+          "wrong_symbol": 7
+        }
+      }
+    },
+    {
+      "id": 3,
+      "spec": {
+        "compact": false,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "parents": [
+        1
+      ],
+      "result": {
+        "n": 12,
+        "ok": 6,
+        "calls": 40,
+        "errors": 6,
+        "tokens": 6039,
+        "reasons": {
+          "ok": 6,
+          "frame_missing": 6
+        }
+      }
+    },
+    {
+      "id": 4,
+      "spec": {
+        "compact": true,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "parents": [
+        1
+      ],
+      "result": {
+        "n": 12,
+        "ok": 2,
+        "calls": 30,
+        "errors": 6,
+        "tokens": 3286,
+        "reasons": {
+          "ok": 2,
+          "frame_missing": 6,
+          "wrong_symbol": 4
+        }
+      }
+    },
+    {
+      "id": 5,
+      "spec": {
+        "compact": false,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 8
+      },
+      "parents": [
+        3
+      ],
+      "result": {
+        "n": 12,
+        "ok": 10,
+        "calls": 50,
+        "errors": 2,
+        "tokens": 8625,
+        "reasons": {
+          "ok": 10,
+          "frame_missing": 2
+        }
+      }
+    },
+    {
+      "id": 6,
+      "spec": {
+        "compact": false,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 16
+      },
+      "parents": [
+        5
+      ],
+      "result": {
+        "n": 12,
+        "ok": 12,
+        "calls": 53,
+        "errors": 0,
+        "tokens": 12409,
+        "reasons": {
+          "ok": 12
+        }
+      }
+    },
+    {
+      "id": 7,
+      "spec": {
+        "compact": true,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 16
+      },
+      "parents": [
+        6
+      ],
+      "result": {
+        "n": 12,
+        "ok": 12,
+        "calls": 53,
+        "errors": 0,
+        "tokens": 5358,
+        "reasons": {
+          "ok": 12
+        }
+      }
+    },
+    {
+      "id": 8,
+      "spec": {
+        "compact": true,
+        "follow": false,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 8
+      },
+      "parents": [
+        4
+      ],
+      "result": {
+        "n": 12,
+        "ok": 3,
+        "calls": 34,
+        "errors": 2,
+        "tokens": 3728,
+        "reasons": {
+          "ok": 3,
+          "frame_missing": 2,
+          "wrong_symbol": 7
+        }
+      }
+    },
+    {
+      "id": 9,
+      "spec": {
+        "compact": true,
+        "follow": true,
+        "match_trace": true,
+        "only_error": true,
+        "radius": 4
+      },
+      "parents": [
+        4
+      ],
+      "result": {
+        "n": 12,
+        "ok": 6,
+        "calls": 40,
+        "errors": 6,
+        "tokens": 4112,
+        "reasons": {
+          "ok": 6,
+          "frame_missing": 6
+        }
+      }
+    }
+  ],
+  "pareto": [
+    0,
+    4,
+    5,
+    7,
+    8,
+    9
+  ],
+  "selected": 7
+}

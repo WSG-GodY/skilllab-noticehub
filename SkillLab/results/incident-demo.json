@@ -1,0 +1,72 @@
+{
+  "id": "f15efb3327809150496f",
+  "case": "manifest",
+  "mode": "archive",
+  "status": "done",
+  "calls": 3,
+  "tokens": 364,
+  "steps": [
+    {
+      "name": "归档与索引",
+      "detail": "20,000 行原始日志已归档，摘要保留请求标识和错误行号 · 97 Token",
+      "tokens": 97
+    },
+    {
+      "name": "按行回查",
+      "detail": "核对第 10002 至 10017 行，保留同一请求的 0 行 · 2 Token",
+      "tokens": 2
+    },
+    {
+      "name": "按行回查",
+      "detail": "核对第 10002 至 10033 行，保留同一请求的 8 行 · 265 Token",
+      "tokens": 265
+    }
+  ],
+  "result": {
+    "file": "decoder.py",
+    "function": "raw_decode",
+    "line": 356,
+    "log_line": 10025,
+    "exception": "JSONDecodeError"
+  },
+  "excerpt": [
+    {
+      "n": 10021,
+      "text": "trace=build-1760   File \"__init__.py\", line 346, in loads"
+    },
+    {
+      "n": 10022,
+      "text": "trace=build-1760     return _default_decoder.decode(s)"
+    },
+    {
+      "n": 10023,
+      "text": "trace=build-1760   File \"decoder.py\", line 338, in decode"
+    },
+    {
+      "n": 10024,
+      "text": "trace=build-1760     obj, end = self.raw_decode(s, idx=_w(s, 0).end())"
+    },
+    {
+      "n": 10025,
+      "text": "trace=build-1760   File \"decoder.py\", line 356, in raw_decode"
+    },
+    {
+      "n": 10026,
+      "text": "trace=build-1760     raise JSONDecodeError(\"Expecting value\", s, err.value) from None"
+    },
+    {
+      "n": 10027,
+      "text": "trace=build-1760 JSONDecodeError: Expecting value: line 1 column 12 (char 11)"
+    },
+    {
+      "n": 10028,
+      "text": "INFO job=build-500 step=67 worker=2 queued"
+    },
+    {
+      "n": 10029,
+      "text": "INFO job=build-500 step=68 worker=3 queued"
+    }
+  ],
+  "anchor": 10025,
+  "message": "已定位到异常栈最内层的 Python 源码位置。"
+}

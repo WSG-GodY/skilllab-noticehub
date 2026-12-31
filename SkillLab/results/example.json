@@ -1,0 +1,105 @@
+{
+  "request": {
+    "key": "WRITE_73",
+    "trace": "t6251"
+  },
+  "expected": {
+    "event": 10001,
+    "frame": 10007,
+    "symbol": "check_test_02",
+    "source_line": 10
+  },
+  "run": {
+    "next": null,
+    "history": [
+      {
+        "tool": "search_log",
+        "args": {
+          "key": "WRITE_73"
+        },
+        "result": [
+          {
+            "line": 9963,
+            "text": "WARN trace=t6251 code=WRITE_73"
+          },
+          {
+            "line": 10001,
+            "text": "ERROR trace=t6251 code=WRITE_73"
+          }
+        ]
+      },
+      {
+        "tool": "read_lines",
+        "args": {
+          "n": 10001,
+          "radius": 16
+        },
+        "result": [
+          {
+            "line": 10007,
+            "text": "DEBUG trace=t6251 frame=stage0_test_02"
+          }
+        ]
+      },
+      {
+        "tool": "lookup_symbol",
+        "args": {
+          "symbol": "stage0_test_02"
+        },
+        "result": {
+          "symbol": "stage0_test_02",
+          "line": 4,
+          "source": "def stage0_test_02():\n    return stage1_test_02()",
+          "calls": [
+            "stage1_test_02"
+          ]
+        }
+      },
+      {
+        "tool": "lookup_symbol",
+        "args": {
+          "symbol": "stage1_test_02"
+        },
+        "result": {
+          "symbol": "stage1_test_02",
+          "line": 7,
+          "source": "def stage1_test_02():\n    return check_test_02()",
+          "calls": [
+            "check_test_02"
+          ]
+        }
+      },
+      {
+        "tool": "lookup_symbol",
+        "args": {
+          "symbol": "check_test_02"
+        },
+        "result": {
+          "symbol": "check_test_02",
+          "line": 10,
+          "source": "def check_test_02():\n    raise ValueError(\"WRITE_73\")",
+          "calls": [
+            "ValueError"
+          ]
+        }
+      }
+    ],
+    "seen": [
+      "[\"search_log\", {\"key\": \"WRITE_73\"}]",
+      "[\"read_lines\", {\"n\": 10001, \"radius\": 16}]",
+      "[\"lookup_symbol\", {\"symbol\": \"stage0_test_02\"}]",
+      "[\"lookup_symbol\", {\"symbol\": \"stage1_test_02\"}]",
+      "[\"lookup_symbol\", {\"symbol\": \"check_test_02\"}]"
+    ],
+    "cost": 505,
+    "issue": "",
+    "answer": {
+      "event": 10001,
+      "frame": 10007,
+      "symbol": "check_test_02",
+      "source_line": 10
+    },
+    "event": 10001,
+    "frame": 10007
+  }
+}

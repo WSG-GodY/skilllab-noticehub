@@ -1,0 +1,52 @@
+[
+  {
+    "request": "Search logs for WRITE_73.",
+    "argument": "WRITE_73",
+    "tool": "read_lines",
+    "result": null,
+    "error": "incompatible_line_argument",
+    "needs_confirmation": true
+  },
+  {
+    "request": "Read lines 10000 to 10004.",
+    "argument": "10001",
+    "tool": "read_lines",
+    "result": [
+      {
+        "line": 9999,
+        "text": "INFO heartbeat worker=1"
+      },
+      {
+        "line": 10000,
+        "text": "INFO heartbeat worker=2"
+      },
+      {
+        "line": 10001,
+        "text": "ERROR trace=t6251 code=WRITE_73"
+      },
+      {
+        "line": 10002,
+        "text": "INFO heartbeat worker=4"
+      },
+      {
+        "line": 10003,
+        "text": "INFO heartbeat worker=5"
+      }
+    ],
+    "needs_confirmation": false
+  },
+  {
+    "request": "Find the definition of check_test_02.",
+    "argument": "check_test_02",
+    "tool": "lookup_symbol",
+    "result": {
+      "symbol": "check_test_02",
+      "line": 10,
+      "source": "def check_test_02():\n    raise ValueError(\"WRITE_73\")",
+      "calls": [
+        "ValueError"
+      ]
+    },
+    "needs_confirmation": false
+  }
+]

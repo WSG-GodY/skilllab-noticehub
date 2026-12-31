@@ -1,0 +1,776 @@
+{
+  "summary": {
+    "n": 54,
+    "model_requests": 12,
+    "rule_requests": 42,
+    "correct": 46,
+    "batch_mode": "Only ambiguous requests were scored in the model batch."
+  },
+  "decisions": [
+    {
+      "request": "Search the service logs for the exact string cache_gate_184.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [],
+        "search_log": [
+          "logs",
+          "search"
+        ]
+      }
+    },
+    {
+      "request": "For the cache_gate_184 incident, read log line 4129 in context.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "context",
+          "line",
+          "read"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "Locate the Python definition of the function cache_gate_184.",
+      "tool": "lookup_symbol",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "definition",
+          "function",
+          "python"
+        ],
+        "read_lines": [],
+        "search_log": []
+      }
+    },
+    {
+      "request": "How often was cache_gate_184 printed to the terminal?",
+      "tool": "search_log",
+      "via": "lora",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [],
+        "search_log": []
+      }
+    },
+    {
+      "request": "What did the job print near row 4129 during cache_gate_184?",
+      "tool": "read_lines",
+      "via": "lora",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "near",
+          "print"
+        ],
+        "search_log": [
+          "did",
+          "job"
+        ]
+      }
+    },
+    {
+      "request": "Which source module contains the body of cache_gate_184?",
+      "tool": "lookup_symbol",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "body",
+          "source"
+        ],
+        "read_lines": [],
+        "search_log": []
+      }
+    },
+    {
+      "request": "All console hits for cache_gate_184, please.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [],
+        "search_log": [
+          "all",
+          "console"
+        ]
+      }
+    },
+    {
+      "request": "cache_gate_184 run, five lines centered on 4129.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "five",
+          "lines",
+          "on"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "cache_gate_184 declaration in the repo, please.",
+      "tool": "lookup_symbol",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "declaration"
+        ],
+        "read_lines": [],
+        "search_log": []
+      }
+    },
+    {
+      "request": "Line 4129 names cache_gate_184. Find every other occurrence in the logs.",
+      "tool": "search_log",
+      "via": "lora",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "line"
+        ],
+        "search_log": [
+          "logs"
+        ]
+      }
+    },
+    {
+      "request": "Line 4129 names cache_gate_184. Give me the raw lines immediately below it.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "give",
+          "line",
+          "lines",
+          "me",
+          "raw"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "Line 4129 names cache_gate_184. Open the function that implements it.",
+      "tool": "lookup_symbol",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "function",
+          "implements"
+        ],
+        "read_lines": [
+          "line"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "Do not open the function cache_gate_184 or jump to line 4129. Look for that name across all logs.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "function"
+        ],
+        "read_lines": [
+          "line"
+        ],
+        "search_log": [
+          "all",
+          "logs"
+        ]
+      }
+    },
+    {
+      "request": "Do not search for cache_gate_184. I only need the text surrounding log line 4129.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "line",
+          "text"
+        ],
+        "search_log": [
+          "search"
+        ]
+      }
+    },
+    {
+      "request": "Do not read line 4129 of the log. Take me to the implementation of cache_gate_184.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "line",
+          "me",
+          "read"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "The build first mentions cache_gate_184 at record 4129. I need all mentions across the entire output.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "at"
+        ],
+        "search_log": [
+          "all",
+          "build",
+          "output"
+        ]
+      }
+    },
+    {
+      "request": "The build mentions cache_gate_184. I only need the three entries adjacent to record 4129.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [],
+        "search_log": [
+          "build",
+          "entries"
+        ]
+      }
+    },
+    {
+      "request": "The build mentions cache_gate_184 at record 4129. Where in the codebase is this routine written?",
+      "tool": "lookup_symbol",
+      "via": "lora",
+      "hits": {
+        "lookup_symbol": [
+          "is"
+        ],
+        "read_lines": [
+          "at"
+        ],
+        "search_log": [
+          "build"
+        ]
+      }
+    },
+    {
+      "request": "Search the service logs for the exact string FLUSH_PACKET_36.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [],
+        "search_log": [
+          "logs",
+          "search"
+        ]
+      }
+    },
+    {
+      "request": "For the FLUSH_PACKET_36 incident, read log line 2917 in context.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "context",
+          "line",
+          "read"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "Locate the Python definition of the function FLUSH_PACKET_36.",
+      "tool": "lookup_symbol",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "definition",
+          "function",
+          "python"
+        ],
+        "read_lines": [],
+        "search_log": []
+      }
+    },
+    {
+      "request": "How often was FLUSH_PACKET_36 printed to the terminal?",
+      "tool": "search_log",
+      "via": "lora",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [],
+        "search_log": []
+      }
+    },
+    {
+      "request": "What did the job print near row 2917 during FLUSH_PACKET_36?",
+      "tool": "read_lines",
+      "via": "lora",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "near",
+          "print"
+        ],
+        "search_log": [
+          "did",
+          "job"
+        ]
+      }
+    },
+    {
+      "request": "Which source module contains the body of FLUSH_PACKET_36?",
+      "tool": "lookup_symbol",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "body",
+          "source"
+        ],
+        "read_lines": [],
+        "search_log": []
+      }
+    },
+    {
+      "request": "All console hits for FLUSH_PACKET_36, please.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [],
+        "search_log": [
+          "all",
+          "console"
+        ]
+      }
+    },
+    {
+      "request": "FLUSH_PACKET_36 run, five lines centered on 2917.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "five",
+          "lines",
+          "on"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "FLUSH_PACKET_36 declaration in the repo, please.",
+      "tool": "lookup_symbol",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "declaration"
+        ],
+        "read_lines": [],
+        "search_log": []
+      }
+    },
+    {
+      "request": "Line 2917 names FLUSH_PACKET_36. Find every other occurrence in the logs.",
+      "tool": "search_log",
+      "via": "lora",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "line"
+        ],
+        "search_log": [
+          "logs"
+        ]
+      }
+    },
+    {
+      "request": "Line 2917 names FLUSH_PACKET_36. Give me the raw lines immediately below it.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "give",
+          "line",
+          "lines",
+          "me",
+          "raw"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "Line 2917 names FLUSH_PACKET_36. Open the function that implements it.",
+      "tool": "lookup_symbol",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "function",
+          "implements"
+        ],
+        "read_lines": [
+          "line"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "Do not open the function FLUSH_PACKET_36 or jump to line 2917. Look for that name across all logs.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "function"
+        ],
+        "read_lines": [
+          "line"
+        ],
+        "search_log": [
+          "all",
+          "logs"
+        ]
+      }
+    },
+    {
+      "request": "Do not search for FLUSH_PACKET_36. I only need the text surrounding log line 2917.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "line",
+          "text"
+        ],
+        "search_log": [
+          "search"
+        ]
+      }
+    },
+    {
+      "request": "Do not read line 2917 of the log. Take me to the implementation of FLUSH_PACKET_36.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "line",
+          "me",
+          "read"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "The build first mentions FLUSH_PACKET_36 at record 2917. I need all mentions across the entire output.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "at"
+        ],
+        "search_log": [
+          "all",
+          "build",
+          "output"
+        ]
+      }
+    },
+    {
+      "request": "The build mentions FLUSH_PACKET_36. I only need the three entries adjacent to record 2917.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [],
+        "search_log": [
+          "build",
+          "entries"
+        ]
+      }
+    },
+    {
+      "request": "The build mentions FLUSH_PACKET_36 at record 2917. Where in the codebase is this routine written?",
+      "tool": "search_log",
+      "via": "lora",
+      "hits": {
+        "lookup_symbol": [
+          "is"
+        ],
+        "read_lines": [
+          "at"
+        ],
+        "search_log": [
+          "build"
+        ]
+      }
+    },
+    {
+      "request": "Search the service logs for the exact string emit_state_529.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [],
+        "search_log": [
+          "logs",
+          "search"
+        ]
+      }
+    },
+    {
+      "request": "For the emit_state_529 incident, read log line 6091 in context.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "context",
+          "line",
+          "read"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "Locate the Python definition of the function emit_state_529.",
+      "tool": "lookup_symbol",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "definition",
+          "function",
+          "python"
+        ],
+        "read_lines": [],
+        "search_log": []
+      }
+    },
+    {
+      "request": "How often was emit_state_529 printed to the terminal?",
+      "tool": "search_log",
+      "via": "lora",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [],
+        "search_log": []
+      }
+    },
+    {
+      "request": "What did the job print near row 6091 during emit_state_529?",
+      "tool": "read_lines",
+      "via": "lora",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "near",
+          "print"
+        ],
+        "search_log": [
+          "did",
+          "job"
+        ]
+      }
+    },
+    {
+      "request": "Which source module contains the body of emit_state_529?",
+      "tool": "lookup_symbol",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "body",
+          "source"
+        ],
+        "read_lines": [],
+        "search_log": []
+      }
+    },
+    {
+      "request": "All console hits for emit_state_529, please.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [],
+        "search_log": [
+          "all",
+          "console"
+        ]
+      }
+    },
+    {
+      "request": "emit_state_529 run, five lines centered on 6091.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "five",
+          "lines",
+          "on"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "emit_state_529 declaration in the repo, please.",
+      "tool": "lookup_symbol",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "declaration"
+        ],
+        "read_lines": [],
+        "search_log": []
+      }
+    },
+    {
+      "request": "Line 6091 names emit_state_529. Find every other occurrence in the logs.",
+      "tool": "search_log",
+      "via": "lora",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "line"
+        ],
+        "search_log": [
+          "logs"
+        ]
+      }
+    },
+    {
+      "request": "Line 6091 names emit_state_529. Give me the raw lines immediately below it.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "give",
+          "line",
+          "lines",
+          "me",
+          "raw"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "Line 6091 names emit_state_529. Open the function that implements it.",
+      "tool": "lookup_symbol",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "function",
+          "implements"
+        ],
+        "read_lines": [
+          "line"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "Do not open the function emit_state_529 or jump to line 6091. Look for that name across all logs.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [
+          "function"
+        ],
+        "read_lines": [
+          "line"
+        ],
+        "search_log": [
+          "all",
+          "logs"
+        ]
+      }
+    },
+    {
+      "request": "Do not search for emit_state_529. I only need the text surrounding log line 6091.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "line",
+          "text"
+        ],
+        "search_log": [
+          "search"
+        ]
+      }
+    },
+    {
+      "request": "Do not read line 6091 of the log. Take me to the implementation of emit_state_529.",
+      "tool": "read_lines",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "line",
+          "me",
+          "read"
+        ],
+        "search_log": []
+      }
+    },
+    {
+      "request": "The build first mentions emit_state_529 at record 6091. I need all mentions across the entire output.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [
+          "at"
+        ],
+        "search_log": [
+          "all",
+          "build",
+          "output"
+        ]
+      }
+    },
+    {
+      "request": "The build mentions emit_state_529. I only need the three entries adjacent to record 6091.",
+      "tool": "search_log",
+      "via": "rule",
+      "hits": {
+        "lookup_symbol": [],
+        "read_lines": [],
+        "search_log": [
+          "build",
+          "entries"
+        ]
+      }
+    },
+    {
+      "request": "The build mentions emit_state_529 at record 6091. Where in the codebase is this routine written?",
+      "tool": "search_log",
+      "via": "lora",
+      "hits": {
+        "lookup_symbol": [
+          "is"
+        ],
+        "read_lines": [
+          "at"
+        ],
+        "search_log": [
+          "build"
+        ]
+      }
+    }
+  ]
+}

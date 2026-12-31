@@ -1,0 +1,384 @@
+{
+  "adapter_tensor_sha256": "cb88caf1203a239419c38d1dbced0a92d6a78752ef318750e55e8ddcc54cf720",
+  "by_arm": {
+    "control": {
+      "base": {
+        "accuracy": 0.3333,
+        "all_three_correct": 0,
+        "conditional_accuracy": 0.3333,
+        "confirm": 0,
+        "correct": 18,
+        "coverage": 1.0,
+        "macro_f1": 0.1667,
+        "matrix": [
+          [
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            18,
+            0,
+            0,
+            0
+          ]
+        ],
+        "n": 54,
+        "triplets": 18,
+        "wrong": 36
+      },
+      "correct_by_style": {
+        "distractor": {
+          "base": 3,
+          "hybrid": 9,
+          "lora": 6,
+          "rule": 6
+        },
+        "explicit": {
+          "base": 3,
+          "hybrid": 9,
+          "lora": 3,
+          "rule": 9
+        },
+        "implicit": {
+          "base": 3,
+          "hybrid": 5,
+          "lora": 6,
+          "rule": 3
+        },
+        "negation": {
+          "base": 3,
+          "hybrid": 6,
+          "lora": 6,
+          "rule": 6
+        },
+        "question": {
+          "base": 3,
+          "hybrid": 8,
+          "lora": 8,
+          "rule": 3
+        },
+        "terse": {
+          "base": 3,
+          "hybrid": 9,
+          "lora": 7,
+          "rule": 9
+        }
+      },
+      "hybrid": {
+        "accuracy": 0.8519,
+        "all_three_correct": 11,
+        "conditional_accuracy": 0.8519,
+        "confirm": 0,
+        "correct": 46,
+        "coverage": 1.0,
+        "macro_f1": 0.851,
+        "matrix": [
+          [
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            14,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            14,
+            0
+          ]
+        ],
+        "n": 54,
+        "triplets": 18,
+        "wrong": 8
+      },
+      "hybrid_model_calls": 12,
+      "lora": {
+        "accuracy": 0.6667,
+        "all_three_correct": 3,
+        "conditional_accuracy": 0.6667,
+        "confirm": 0,
+        "correct": 36,
+        "coverage": 1.0,
+        "macro_f1": 0.6527,
+        "matrix": [
+          [
+            15,
+            3,
+            0,
+            0
+          ],
+          [
+            7,
+            7,
+            4,
+            0
+          ],
+          [
+            3,
+            1,
+            14,
+            0
+          ]
+        ],
+        "n": 54,
+        "triplets": 18,
+        "wrong": 18
+      },
+      "rule": {
+        "accuracy": 0.6667,
+        "all_three_correct": 6,
+        "conditional_accuracy": 0.8571,
+        "confirm": 12,
+        "correct": 36,
+        "coverage": 0.7778,
+        "macro_f1": 0.7515,
+        "matrix": [
+          [
+            12,
+            0,
+            0,
+            6
+          ],
+          [
+            3,
+            12,
+            0,
+            3
+          ],
+          [
+            0,
+            3,
+            12,
+            3
+          ]
+        ],
+        "n": 54,
+        "triplets": 18,
+        "wrong": 6
+      }
+    },
+    "numbered": {
+      "base": {
+        "accuracy": 0.3333,
+        "all_three_correct": 0,
+        "conditional_accuracy": 0.3333,
+        "confirm": 0,
+        "correct": 18,
+        "coverage": 1.0,
+        "macro_f1": 0.1667,
+        "matrix": [
+          [
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            18,
+            0,
+            0,
+            0
+          ]
+        ],
+        "n": 54,
+        "triplets": 18,
+        "wrong": 36
+      },
+      "correct_by_style": {
+        "distractor": {
+          "base": 3,
+          "hybrid": 9,
+          "lora": 8,
+          "rule": 6
+        },
+        "explicit": {
+          "base": 3,
+          "hybrid": 9,
+          "lora": 3,
+          "rule": 9
+        },
+        "implicit": {
+          "base": 3,
+          "hybrid": 4,
+          "lora": 6,
+          "rule": 3
+        },
+        "negation": {
+          "base": 3,
+          "hybrid": 6,
+          "lora": 6,
+          "rule": 6
+        },
+        "question": {
+          "base": 3,
+          "hybrid": 9,
+          "lora": 9,
+          "rule": 3
+        },
+        "terse": {
+          "base": 3,
+          "hybrid": 9,
+          "lora": 7,
+          "rule": 9
+        }
+      },
+      "hybrid": {
+        "accuracy": 0.8519,
+        "all_three_correct": 12,
+        "conditional_accuracy": 0.8519,
+        "confirm": 0,
+        "correct": 46,
+        "coverage": 1.0,
+        "macro_f1": 0.85,
+        "matrix": [
+          [
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            15,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            13,
+            0
+          ]
+        ],
+        "n": 54,
+        "triplets": 18,
+        "wrong": 8
+      },
+      "hybrid_model_calls": 12,
+      "lora": {
+        "accuracy": 0.7222,
+        "all_three_correct": 7,
+        "conditional_accuracy": 0.7222,
+        "confirm": 0,
+        "correct": 39,
+        "coverage": 1.0,
+        "macro_f1": 0.7208,
+        "matrix": [
+          [
+            15,
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            11,
+            3,
+            0
+          ],
+          [
+            2,
+            3,
+            13,
+            0
+          ]
+        ],
+        "n": 54,
+        "triplets": 18,
+        "wrong": 15
+      },
+      "rule": {
+        "accuracy": 0.6667,
+        "all_three_correct": 6,
+        "conditional_accuracy": 0.8571,
+        "confirm": 12,
+        "correct": 36,
+        "coverage": 0.7778,
+        "macro_f1": 0.7515,
+        "matrix": [
+          [
+            12,
+            0,
+            0,
+            6
+          ],
+          [
+            3,
+            12,
+            0,
+            3
+          ],
+          [
+            0,
+            3,
+            12,
+            3
+          ]
+        ],
+        "n": 54,
+        "triplets": 18,
+        "wrong": 6
+      }
+    }
+  },
+  "cases_sha256": "e3920700af0c7eba0e823078ed482ff2bd016f04be6e5a3f84bd4170a2a34e45",
+  "columns": [
+    "search_log",
+    "read_lines",
+    "lookup_symbol",
+    "confirm"
+  ],
+  "paired_changes": {
+    "base": {
+      "flips": 0,
+      "gained": 0,
+      "lost": 0,
+      "pairs": 54
+    },
+    "hybrid": {
+      "flips": 2,
+      "gained": 1,
+      "lost": 1,
+      "pairs": 54
+    },
+    "lora": {
+      "flips": 7,
+      "gained": 4,
+      "lost": 1,
+      "pairs": 54
+    },
+    "rule": {
+      "flips": 0,
+      "gained": 0,
+      "lost": 0,
+      "pairs": 54
+    }
+  },
+  "rows": [
+    "search_log",
+    "read_lines",
+    "lookup_symbol"
+  ],
+  "rubric": "Existing prompt. A/B/C restricted choice. Rule counts distinct train-only single-label cues. No unique winner => confirm. Hybrid uses LoRA exactly on confirmation cases. No tuning.",
+  "scope": "Synthetic paired audit only, no real incidents. Separate from initial held-out score.",
+  "script_sha256": "b4027507272da031e323a9a4dbd7da0693b763e2c2d62d4e67fba60472b02fee"
+}

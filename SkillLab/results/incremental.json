@@ -1,0 +1,688 @@
+{
+  "scope": "Paired synthetic logs, measured after the event is indexed. Only range scans and returned JSON are counted.",
+  "cases": 36,
+  "config": {
+    "radius": 16,
+    "reads": 4,
+    "cap": 4096
+  },
+  "totals": {
+    "prefix": {
+      "correct": 36,
+      "calls": 99,
+      "scanned": 4416,
+      "repeated": 1920,
+      "json_chars": 51587
+    },
+    "cursor": {
+      "correct": 36,
+      "calls": 99,
+      "scanned": 2496,
+      "repeated": 0,
+      "json_chars": 25853
+    }
+  },
+  "reduction_percent": {
+    "scanned": 43.5,
+    "json_chars": 49.9
+  },
+  "controls": [
+    "truncated traceback",
+    "out of reads",
+    "ending outside 128-line budget",
+    "foreign exception",
+    "overlarge payload",
+    "empty tail",
+    "empty windows before traceback"
+  ],
+  "cases_by_condition": [
+    {
+      "offset": 8,
+      "stride": 2,
+      "prefix": {
+        "correct": 1,
+        "calls": 1,
+        "scanned": 16,
+        "repeated": 0,
+        "json_chars": 271
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 1,
+        "scanned": 16,
+        "repeated": 0,
+        "json_chars": 271
+      }
+    },
+    {
+      "offset": 8,
+      "stride": 5,
+      "prefix": {
+        "correct": 1,
+        "calls": 1,
+        "scanned": 16,
+        "repeated": 0,
+        "json_chars": 273
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 1,
+        "scanned": 16,
+        "repeated": 0,
+        "json_chars": 273
+      }
+    },
+    {
+      "offset": 8,
+      "stride": 11,
+      "prefix": {
+        "correct": 1,
+        "calls": 1,
+        "scanned": 16,
+        "repeated": 0,
+        "json_chars": 238
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 1,
+        "scanned": 16,
+        "repeated": 0,
+        "json_chars": 238
+      }
+    },
+    {
+      "offset": 16,
+      "stride": 2,
+      "prefix": {
+        "correct": 1,
+        "calls": 1,
+        "scanned": 16,
+        "repeated": 0,
+        "json_chars": 410
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 1,
+        "scanned": 16,
+        "repeated": 0,
+        "json_chars": 410
+      }
+    },
+    {
+      "offset": 16,
+      "stride": 5,
+      "prefix": {
+        "correct": 1,
+        "calls": 1,
+        "scanned": 16,
+        "repeated": 0,
+        "json_chars": 343
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 1,
+        "scanned": 16,
+        "repeated": 0,
+        "json_chars": 343
+      }
+    },
+    {
+      "offset": 16,
+      "stride": 11,
+      "prefix": {
+        "correct": 1,
+        "calls": 1,
+        "scanned": 16,
+        "repeated": 0,
+        "json_chars": 273
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 1,
+        "scanned": 16,
+        "repeated": 0,
+        "json_chars": 273
+      }
+    },
+    {
+      "offset": 17,
+      "stride": 2,
+      "prefix": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 48,
+        "repeated": 16,
+        "json_chars": 845
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 32,
+        "repeated": 0,
+        "json_chars": 446
+      }
+    },
+    {
+      "offset": 17,
+      "stride": 5,
+      "prefix": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 48,
+        "repeated": 16,
+        "json_chars": 639
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 32,
+        "repeated": 0,
+        "json_chars": 344
+      }
+    },
+    {
+      "offset": 17,
+      "stride": 11,
+      "prefix": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 48,
+        "repeated": 16,
+        "json_chars": 500
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 32,
+        "repeated": 0,
+        "json_chars": 274
+      }
+    },
+    {
+      "offset": 29,
+      "stride": 2,
+      "prefix": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 48,
+        "repeated": 16,
+        "json_chars": 1053
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 32,
+        "repeated": 0,
+        "json_chars": 655
+      }
+    },
+    {
+      "offset": 29,
+      "stride": 5,
+      "prefix": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 48,
+        "repeated": 16,
+        "json_chars": 709
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 32,
+        "repeated": 0,
+        "json_chars": 414
+      }
+    },
+    {
+      "offset": 29,
+      "stride": 11,
+      "prefix": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 48,
+        "repeated": 16,
+        "json_chars": 535
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 32,
+        "repeated": 0,
+        "json_chars": 309
+      }
+    },
+    {
+      "offset": 32,
+      "stride": 2,
+      "prefix": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 48,
+        "repeated": 16,
+        "json_chars": 1088
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 32,
+        "repeated": 0,
+        "json_chars": 690
+      }
+    },
+    {
+      "offset": 32,
+      "stride": 5,
+      "prefix": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 48,
+        "repeated": 16,
+        "json_chars": 744
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 32,
+        "repeated": 0,
+        "json_chars": 449
+      }
+    },
+    {
+      "offset": 32,
+      "stride": 11,
+      "prefix": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 48,
+        "repeated": 16,
+        "json_chars": 535
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 2,
+        "scanned": 32,
+        "repeated": 0,
+        "json_chars": 309
+      }
+    },
+    {
+      "offset": 33,
+      "stride": 2,
+      "prefix": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 112,
+        "repeated": 48,
+        "json_chars": 1802
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 64,
+        "repeated": 0,
+        "json_chars": 726
+      }
+    },
+    {
+      "offset": 33,
+      "stride": 5,
+      "prefix": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 112,
+        "repeated": 48,
+        "json_chars": 1145
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 64,
+        "repeated": 0,
+        "json_chars": 450
+      }
+    },
+    {
+      "offset": 33,
+      "stride": 11,
+      "prefix": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 112,
+        "repeated": 48,
+        "json_chars": 797
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 64,
+        "repeated": 0,
+        "json_chars": 310
+      }
+    },
+    {
+      "offset": 58,
+      "stride": 2,
+      "prefix": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 112,
+        "repeated": 48,
+        "json_chars": 2249
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 64,
+        "repeated": 0,
+        "json_chars": 1181
+      }
+    },
+    {
+      "offset": 58,
+      "stride": 5,
+      "prefix": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 112,
+        "repeated": 48,
+        "json_chars": 1242
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 64,
+        "repeated": 0,
+        "json_chars": 625
+      }
+    },
+    {
+      "offset": 58,
+      "stride": 11,
+      "prefix": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 112,
+        "repeated": 48,
+        "json_chars": 824
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 64,
+        "repeated": 0,
+        "json_chars": 415
+      }
+    },
+    {
+      "offset": 64,
+      "stride": 2,
+      "prefix": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 112,
+        "repeated": 48,
+        "json_chars": 2284
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 64,
+        "repeated": 0,
+        "json_chars": 1251
+      }
+    },
+    {
+      "offset": 64,
+      "stride": 5,
+      "prefix": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 112,
+        "repeated": 48,
+        "json_chars": 1277
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 64,
+        "repeated": 0,
+        "json_chars": 660
+      }
+    },
+    {
+      "offset": 64,
+      "stride": 11,
+      "prefix": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 112,
+        "repeated": 48,
+        "json_chars": 824
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 3,
+        "scanned": 64,
+        "repeated": 0,
+        "json_chars": 415
+      }
+    },
+    {
+      "offset": 65,
+      "stride": 2,
+      "prefix": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 240,
+        "repeated": 112,
+        "json_chars": 3558
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 128,
+        "repeated": 0,
+        "json_chars": 1287
+      }
+    },
+    {
+      "offset": 65,
+      "stride": 5,
+      "prefix": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 240,
+        "repeated": 112,
+        "json_chars": 1888
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 128,
+        "repeated": 0,
+        "json_chars": 661
+      }
+    },
+    {
+      "offset": 65,
+      "stride": 11,
+      "prefix": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 240,
+        "repeated": 112,
+        "json_chars": 1191
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 128,
+        "repeated": 0,
+        "json_chars": 416
+      }
+    },
+    {
+      "offset": 103,
+      "stride": 2,
+      "prefix": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 240,
+        "repeated": 112,
+        "json_chars": 4252
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 128,
+        "repeated": 0,
+        "json_chars": 1989
+      }
+    },
+    {
+      "offset": 103,
+      "stride": 5,
+      "prefix": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 240,
+        "repeated": 112,
+        "json_chars": 2091
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 128,
+        "repeated": 0,
+        "json_chars": 942
+      }
+    },
+    {
+      "offset": 103,
+      "stride": 11,
+      "prefix": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 240,
+        "repeated": 112,
+        "json_chars": 1253
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 128,
+        "repeated": 0,
+        "json_chars": 556
+      }
+    },
+    {
+      "offset": 126,
+      "stride": 2,
+      "prefix": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 240,
+        "repeated": 112,
+        "json_chars": 4648
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 128,
+        "repeated": 0,
+        "json_chars": 2385
+      }
+    },
+    {
+      "offset": 126,
+      "stride": 5,
+      "prefix": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 240,
+        "repeated": 112,
+        "json_chars": 2271
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 128,
+        "repeated": 0,
+        "json_chars": 1122
+      }
+    },
+    {
+      "offset": 126,
+      "stride": 11,
+      "prefix": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 240,
+        "repeated": 112,
+        "json_chars": 1325
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 128,
+        "repeated": 0,
+        "json_chars": 628
+      }
+    },
+    {
+      "offset": 128,
+      "stride": 2,
+      "prefix": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 240,
+        "repeated": 112,
+        "json_chars": 4614
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 128,
+        "repeated": 0,
+        "json_chars": 2386
+      }
+    },
+    {
+      "offset": 128,
+      "stride": 5,
+      "prefix": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 240,
+        "repeated": 112,
+        "json_chars": 2271
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 128,
+        "repeated": 0,
+        "json_chars": 1122
+      }
+    },
+    {
+      "offset": 128,
+      "stride": 11,
+      "prefix": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 240,
+        "repeated": 112,
+        "json_chars": 1325
+      },
+      "cursor": {
+        "correct": 1,
+        "calls": 4,
+        "scanned": 128,
+        "repeated": 0,
+        "json_chars": 628
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "scope": "synthetic Python log + source incidents, rule-based GEPA proposals, held out after selection",
+  "train": 24,
+  "validation": 12,
+  "test": 30,
+  "candidates": 10,
+  "proposals": 9,
+  "selected": 7,
+  "pareto": [
+    0,
+    4,
+    5,
+    7,
+    8,
+    9
+  ],
+  "metric_calls": 4008,
+  "seed": {
+    "n": 30,
+    "ok": 9,
+    "calls": 86,
+    "errors": 4,
+    "tokens": 13375,
+    "reasons": {
+      "frame_missing": 4,
+      "wrong_symbol": 3,
+      "wrong_level": 14,
+      "ok": 9
+    }
+  },
+  "evolved": {
+    "n": 30,
+    "ok": 28,
+    "calls": 109,
+    "errors": 1,
+    "tokens": 11412,
+    "reasons": {
+      "frame_missing": 1,
+      "wrong_symbol": 1,
+      "ok": 28
+    }
+  },
+  "ablation": {
+    "match_trace": {
+      "n": 30,
+      "ok": 28,
+      "calls": 109,
+      "errors": 1,
+      "tokens": 11412,
+      "reasons": {
+        "frame_missing": 1,
+        "wrong_symbol": 1,
+        "ok": 28
+      }
+    },
+    "only_error": {
+      "n": 30,
+      "ok": 14,
+      "calls": 95,
+      "errors": 1,
+      "tokens": 9716,
+      "reasons": {
+        "frame_missing": 1,
+        "wrong_symbol": 1,
+        "wrong_level": 14,
+        "ok": 14
+      }
+    },
+    "radius": {
+      "n": 30,
+      "ok": 19,
+      "calls": 89,
+      "errors": 10,
+      "tokens": 9461,
+      "reasons": {
+        "frame_missing": 10,
+        "wrong_symbol": 1,
+        "ok": 19
+      }
+    },
+    "follow": {
+      "n": 30,
+      "ok": 17,
+      "calls": 89,
+      "errors": 1,
+      "tokens": 9772,
+      "reasons": {
+        "frame_missing": 1,
+        "wrong_symbol": 12,
+        "ok": 17
+      }
+    },
+    "compact": {
+      "n": 30,
+      "ok": 28,
+      "calls": 109,
+      "errors": 1,
+      "tokens": 29147,
+      "reasons": {
+        "frame_missing": 1,
+        "wrong_symbol": 1,
+        "ok": 28
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{"split": "train", "template": "train0-0", "request": "Search logs for queue timeout.", "tool": "search_log"}
+{"split": "train", "template": "train0-0", "request": "Search logs for write rejected.", "tool": "search_log"}
+{"split": "train", "template": "train0-0", "request": "Search logs for socket closed.", "tool": "search_log"}
+{"split": "train", "template": "train0-1", "request": "Find all occurrences of cache full in the logs.", "tool": "search_log"}
+{"split": "train", "template": "train0-1", "request": "Find all occurrences of duplicate key in the logs.", "tool": "search_log"}
+{"split": "train", "template": "train0-1", "request": "Find all occurrences of job stopped in the logs.", "tool": "search_log"}
+{"split": "train", "template": "train0-2", "request": "Which log entries contain queue timeout?", "tool": "search_log"}
+{"split": "train", "template": "train0-2", "request": "Which log entries contain write rejected?", "tool": "search_log"}
+{"split": "train", "template": "train0-2", "request": "Which log entries contain socket closed?", "tool": "search_log"}
+{"split": "train", "template": "train0-3", "request": "Check the logs for cache full.", "tool": "search_log"}
+{"split": "train", "template": "train0-3", "request": "Check the logs for duplicate key.", "tool": "search_log"}
+{"split": "train", "template": "train0-3", "request": "Check the logs for job stopped.", "tool": "search_log"}
+{"split": "train", "template": "train0-4", "request": "Locate the message queue timeout in the build log.", "tool": "search_log"}
+{"split": "train", "template": "train0-4", "request": "Locate the message write rejected in the build log.", "tool": "search_log"}
+{"split": "train", "template": "train0-4", "request": "Locate the message socket closed in the build log.", "tool": "search_log"}
+{"split": "train", "template": "train0-5", "request": "Scan the event stream for cache full.", "tool": "search_log"}
+{"split": "train", "template": "train0-5", "request": "Scan the event stream for duplicate key.", "tool": "search_log"}
+{"split": "train", "template": "train0-5", "request": "Scan the event stream for job stopped.", "tool": "search_log"}
+{"split": "train", "template": "train0-6", "request": "Show log entries matching queue timeout.", "tool": "search_log"}
+{"split": "train", "template": "train0-6", "request": "Show log entries matching write rejected.", "tool": "search_log"}
+{"split": "train", "template": "train0-6", "request": "Show log entries matching socket closed.", "tool": "search_log"}
+{"split": "train", "template": "train0-7", "request": "Where did cache full appear in the log?", "tool": "search_log"}
+{"split": "train", "template": "train0-7", "request": "Where did duplicate key appear in the log?", "tool": "search_log"}
+{"split": "train", "template": "train0-7", "request": "Where did job stopped appear in the log?", "tool": "search_log"}
+{"split": "train", "template": "train0-8", "request": "Filter the latest logs for queue timeout.", "tool": "search_log"}
+{"split": "train", "template": "train0-8", "request": "Filter the latest logs for write rejected.", "tool": "search_log"}
+{"split": "train", "template": "train0-8", "request": "Filter the latest logs for socket closed.", "tool": "search_log"}
+{"split": "train", "template": "train0-9", "request": "Find the error cache full in the console output.", "tool": "search_log"}
+{"split": "train", "template": "train0-9", "request": "Find the error duplicate key in the console output.", "tool": "search_log"}
+{"split": "train", "template": "train0-9", "request": "Find the error job stopped in the console output.", "tool": "search_log"}
+{"split": "train", "template": "train1-0", "request": "Read lines 500 to 506.", "tool": "read_lines"}
+{"split": "train", "template": "train1-0", "request": "Read lines 537 to 543.", "tool": "read_lines"}
+{"split": "train", "template": "train1-0", "request": "Read lines 574 to 580.", "tool": "read_lines"}
+{"split": "train", "template": "train1-1", "request": "Show the text around line 611.", "tool": "read_lines"}
+{"split": "train", "template": "train1-1", "request": "Show the text around line 648.", "tool": "read_lines"}
+{"split": "train", "template": "train1-1", "request": "Show the text around line 685.", "tool": "read_lines"}
+{"split": "train", "template": "train1-2", "request": "What happened on line 722?", "tool": "read_lines"}
+{"split": "train", "template": "train1-2", "request": "What happened on line 759?", "tool": "read_lines"}
+{"split": "train", "template": "train1-2", "request": "What happened on line 796?", "tool": "read_lines"}
+{"split": "train", "template": "train1-3", "request": "Open the log at line 833.", "tool": "read_lines"}
+{"split": "train", "template": "train1-3", "request": "Open the log at line 870.", "tool": "read_lines"}
+{"split": "train", "template": "train1-3", "request": "Open the log at line 907.", "tool": "read_lines"}
+{"split": "train", "template": "train1-4", "request": "Display lines 944 through 950.", "tool": "read_lines"}
+{"split": "train", "template": "train1-4", "request": "Display lines 981 through 987.", "tool": "read_lines"}
+{"split": "train", "template": "train1-4", "request": "Display lines 1018 through 1024.", "tool": "read_lines"}
+{"split": "train", "template": "train1-5", "request": "Give me five lines near line 1055.", "tool": "read_lines"}
+{"split": "train", "template": "train1-5", "request": "Give me five lines near line 1092.", "tool": "read_lines"}
+{"split": "train", "template": "train1-5", "request": "Give me five lines near line 1129.", "tool": "read_lines"}
+{"split": "train", "template": "train1-6", "request": "Print the raw excerpt starting at line 1166.", "tool": "read_lines"}
+{"split": "train", "template": "train1-6", "request": "Print the raw excerpt starting at line 1203.", "tool": "read_lines"}
+{"split": "train", "template": "train1-6", "request": "Print the raw excerpt starting at line 1240.", "tool": "read_lines"}
+{"split": "train", "template": "train1-7", "request": "Read log rows 1277–1283.", "tool": "read_lines"}
+{"split": "train", "template": "train1-7", "request": "Read log rows 1314–1320.", "tool": "read_lines"}
+{"split": "train", "template": "train1-7", "request": "Read log rows 1351–1357.", "tool": "read_lines"}
+{"split": "train", "template": "train1-8", "request": "Look at the context of log line 1388.", "tool": "read_lines"}
+{"split": "train", "template": "train1-8", "request": "Look at the context of log line 1425.", "tool": "read_lines"}
+{"split": "train", "template": "train1-8", "request": "Look at the context of log line 1462.", "tool": "read_lines"}
+{"split": "train", "template": "train1-9", "request": "Quote the section at line 1499.", "tool": "read_lines"}
+{"split": "train", "template": "train1-9", "request": "Quote the section at line 1536.", "tool": "read_lines"}
+{"split": "train", "template": "train1-9", "request": "Quote the section at line 1573.", "tool": "read_lines"}
+{"split": "train", "template": "train2-0", "request": "Find the definition of load_batch.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-0", "request": "Find the definition of reset_pool.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-0", "request": "Find the definition of copy_record.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-1", "request": "Locate the function scan_files in source.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-1", "request": "Locate the function add_order in source.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-1", "request": "Locate the function flush_cache in source.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-2", "request": "Where is load_batch implemented?", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-2", "request": "Where is reset_pool implemented?", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-2", "request": "Where is copy_record implemented?", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-3", "request": "Open the Python function scan_files.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-3", "request": "Open the Python function add_order.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-3", "request": "Open the Python function flush_cache.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-4", "request": "Which file defines load_batch?", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-4", "request": "Which file defines reset_pool?", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-4", "request": "Which file defines copy_record?", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-5", "request": "Look up symbol scan_files.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-5", "request": "Look up symbol add_order.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-5", "request": "Look up symbol flush_cache.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-6", "request": "Navigate to the declaration of load_batch.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-6", "request": "Navigate to the declaration of reset_pool.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-6", "request": "Navigate to the declaration of copy_record.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-7", "request": "Show the body of scan_files.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-7", "request": "Show the body of add_order.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-7", "request": "Show the body of flush_cache.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-8", "request": "Find the source for method load_batch.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-8", "request": "Find the source for method reset_pool.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-8", "request": "Find the source for method copy_record.", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-9", "request": "What code implements scan_files?", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-9", "request": "What code implements add_order?", "tool": "lookup_symbol"}
+{"split": "train", "template": "train2-9", "request": "What code implements flush_cache?", "tool": "lookup_symbol"}
+{"split": "test", "template": "test0-0", "request": "Grep for the fragment stale lock in yesterday's output.", "tool": "search_log"}
+{"split": "test", "template": "test0-0", "request": "Grep for the fragment invalid slot in yesterday's output.", "tool": "search_log"}
+{"split": "test", "template": "test0-1", "request": "List every record mentioning retry exhausted.", "tool": "search_log"}
+{"split": "test", "template": "test0-1", "request": "List every record mentioning buffer empty.", "tool": "search_log"}
+{"split": "test", "template": "test0-2", "request": "Did the trace ever emit broken pipe?", "tool": "search_log"}
+{"split": "test", "template": "test0-2", "request": "Did the trace ever emit stale lock?", "tool": "search_log"}
+{"split": "test", "template": "test0-3", "request": "Identify the position of invalid slot in the application logs.", "tool": "search_log"}
+{"split": "test", "template": "test0-3", "request": "Identify the position of retry exhausted in the application logs.", "tool": "search_log"}
+{"split": "test", "template": "test0-4", "request": "Pull the log hits for keyword buffer empty.", "tool": "search_log"}
+{"split": "test", "template": "test0-4", "request": "Pull the log hits for keyword broken pipe.", "tool": "search_log"}
+{"split": "test", "template": "test1-0", "request": "Fetch the next few records after line 7300.", "tool": "read_lines"}
+{"split": "test", "template": "test1-0", "request": "Fetch the next few records after line 7337.", "tool": "read_lines"}
+{"split": "test", "template": "test1-1", "request": "I need a verbatim snippet at row 7374.", "tool": "read_lines"}
+{"split": "test", "template": "test1-1", "request": "I need a verbatim snippet at row 7411.", "tool": "read_lines"}
+{"split": "test", "template": "test1-2", "request": "Inspect log offsets 7448 through 7454.", "tool": "read_lines"}
+{"split": "test", "template": "test1-2", "request": "Inspect log offsets 7485 through 7491.", "tool": "read_lines"}
+{"split": "test", "template": "test1-3", "request": "Return the neighbors of entry number 7522.", "tool": "read_lines"}
+{"split": "test", "template": "test1-3", "request": "Return the neighbors of entry number 7559.", "tool": "read_lines"}
+{"split": "test", "template": "test1-4", "request": "Expand the region surrounding log line 7596.", "tool": "read_lines"}
+{"split": "test", "template": "test1-4", "request": "Expand the region surrounding log line 7633.", "tool": "read_lines"}
+{"split": "test", "template": "test2-0", "request": "Take me to the Python implementation of verify_ticket.", "tool": "lookup_symbol"}
+{"split": "test", "template": "test2-0", "request": "Take me to the Python implementation of notify_subscribers.", "tool": "lookup_symbol"}
+{"split": "test", "template": "test2-1", "request": "Resolve the source location of open_stream.", "tool": "lookup_symbol"}
+{"split": "test", "template": "test2-1", "request": "Resolve the source location of rotate_blob.", "tool": "lookup_symbol"}
+{"split": "test", "template": "test2-2", "request": "In which module is collect_metrics declared?", "tool": "lookup_symbol"}
+{"split": "test", "template": "test2-2", "request": "In which module is verify_ticket declared?", "tool": "lookup_symbol"}
+{"split": "test", "template": "test2-3", "request": "Retrieve source lines for the routine called notify_subscribers.", "tool": "lookup_symbol"}
+{"split": "test", "template": "test2-3", "request": "Retrieve source lines for the routine called open_stream.", "tool": "lookup_symbol"}
+{"split": "test", "template": "test2-4", "request": "Trace the definition site of rotate_blob in this repository.", "tool": "lookup_symbol"}
+{"split": "test", "template": "test2-4", "request": "Trace the definition site of collect_metrics in this repository.", "tool": "lookup_symbol"}
